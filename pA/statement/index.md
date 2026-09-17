@@ -3,6 +3,7 @@
 \begin{figure}[h]
 \centering
 \includegraphics[width=2in]{title.jpg}
+\includegraphics[width=2in]{title2.jpg}
 \caption{白井黑子and御坂美琴}
 \end{figure}
 
