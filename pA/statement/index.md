@@ -4,6 +4,7 @@
 \centering
 \includegraphics[width=2in]{title.jpg}
 \includegraphics[width=2in]{title2.jpg}
+\includegraphics[width=2in]{t1.jpg}
 \caption{白井黑子and御坂美琴}
 \end{figure}
 
@@ -15,6 +16,14 @@
 將兩人的分數以直方圖呈現出來並相互反向旋轉90度使得兩個分數圖形底部面向外側，美琴與黑子可以某種特定的配合方式在頂部互相嵌合其能力分數進行配合作戰，試求出將頂對頂進行相對位置滑動所有嵌合方法中的「最小空隙」使其消耗多餘能量最少，以及在此條件下的「最小組合面積」以求最佳效率（其中「組合面積」表示為外框所圍的面積），若組合後該項僅一人有分數，則不列入計算。
 
 *AIM擴散力場：由能力者無意識所發出的微弱能量，為 An Involuntary Movement 的縮寫，能力者可能在無形之中產生對現實世界的干涉，釋放形式會因能力不同而改變，由於過於微弱因此僅能靠儀器檢測，但大量共振可能會對現實造成不可逆的後果。
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=2in]{t2.jpg}
+\includegraphics[width=2in]{t3.jpg}
+\includegraphics[width=2in]{t4.jpg}
+\caption{白井黑子and御坂美琴}
+\end{figure}
 
 \clearpage
 
@@ -75,3 +84,11 @@ B方法，大小 $3\times 7$ 空隙 $2$ 格（多出來那排不算）
 ```
 最小空隙答案為：大小 $21$ 空隙 $2$  
 多組並列最小空隙時，讓大小盡可能小  
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=2in]{t5.jpg}
+\includegraphics[width=2in]{t6.jpg}
+\includegraphics[width=2in]{t7.jpg}
+\caption{白井黑子and御坂美琴}
+\end{figure}
