@@ -21,7 +21,7 @@
 \centering
 \includegraphics[width=2in]{t2.jpg}
 \includegraphics[width=2in]{t3.jpg}
-\includegraphics[width=2in]{t4.jpg}
+\includegraphics[width=2in]{asdfg.jpg}
 \caption{白井黑子and御坂美琴}
 \end{figure}
 
@@ -86,7 +86,7 @@ B方法，大小 $3\times 7$ 空隙 $2$ 格（多出來那排不算）
 \begin{figure}[h]
 \centering
 \includegraphics[width=2in]{t5.jpg}
-\includegraphics[width=2in]{t6.jpg}
+\includegraphics[width=2in]{title2.jpg}
 \includegraphics[width=2in]{t7.jpg}
 \caption{白井黑子and御坂美琴}
 \end{figure}
