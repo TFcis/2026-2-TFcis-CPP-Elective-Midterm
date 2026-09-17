@@ -9,10 +9,10 @@
 | --- | --- | --- | --- | --- |
 | problem.json syntax | [:white_check_mark:](pA/problem.json) | [:white_check_mark:](pB/problem.json) | [:white_check_mark:](pC/problem.json) | [:white_check_mark:](pD/problem.json) |
 | subtasks.json syntax | [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
-| contest_name |  [:x:](pA/problem.json) | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
+| contest_name |  [:white_check_mark:](pA/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
 | problem_label |  [:white_check_mark:](pA/problem.json) | [:white_check_mark:](pB/problem.json) | [:white_check_mark:](pC/problem.json) | [:white_check_mark:](pD/problem.json) |
-| name |  [:x:](pA/problem.json) | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
-| title |  [:x:](pA/problem.json) | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
+| name |  [:white_check_mark:](pA/problem.json)<br>LOVELALA<3 | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
+| title |  [:white_check_mark:](pA/problem.json)<br>關於AIM擴散力場在特定波段下的增幅反應 | [:x:](pB/problem.json) | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
 | memory_limit |  512 | 512 | 512 | 512 |
 | time_limit |  1.0 | 1.0 | 1.0 | 1.0 |
 | has_checker |  False | False | False | False |
