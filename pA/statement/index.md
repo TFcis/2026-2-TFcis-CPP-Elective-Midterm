@@ -3,7 +3,7 @@
 \begin{figure}[h]
 \centering
 \includegraphics[width=2in]{title.jpg}
-\caption{白井黑子 & 御坂美琴}
+\caption{白井黑子&御坂美琴}
 \end{figure}
 
 新的一學期開始了，學園都市的學生們回到學校開始學習AIM擴散力場的原理，常盤台中學的御坂美琴與白井黑子在例行的身體檢查中偶然發現兩人的AIM擴散力場在某些特定的配合下能組合出神秘共振，由於兩人是不可分割的羈絆，因此使得兩人可引發共振而互相補足對方弱點以達到最強戰力組合。  
