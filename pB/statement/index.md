@@ -2,7 +2,7 @@
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=2in]{title.png}
+\includegraphics[width=2in]{title.jpg}
 \caption{一方通行與上条當麻}
 \end{figure}
 
