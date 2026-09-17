@@ -9,9 +9,39 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "s1": {
             "index": 1,
-            "score": 100,
+            "score": 15,
+            "text": "$n\\leq 100$",
+            "validators": []
+        },
+        "s2": {
+            "index": 2,
+            "score": 15,
+            "text": "$n\\leq 1000$",
+            "validators": []
+        },
+        "s3": {
+            "index": 3,
+            "score": 15,
+            "text": "$n\\leq 10000$",
+            "validators": []
+        },
+        "s4": {
+            "index": 4,
+            "score": 15,
+            "text": "$n$為1000的倍數",
+            "validators": []
+        },
+        "s5": {
+            "index": 5,
+            "score": 15,
+            "text": "$n$為100的倍數",
+            "validators": []
+        },
+        "full": {
+            "index": 6,
+            "score": 25,
             "text": "無額外限制",
             "validators": []
         }

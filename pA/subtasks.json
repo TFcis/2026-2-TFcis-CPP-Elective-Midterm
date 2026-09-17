@@ -9,6 +9,48 @@
             "text": "範例輸入輸出",
             "validators": []
         },
+        "s1": {
+            "index": 1,
+            "score": 10,
+            "text": "$n = m = 1$",
+            "validators": []
+        },
+        "s2": {
+            "index": 2,
+            "score": 10,
+            "text": "$n = 1$",
+            "validators": []
+        },
+        "s3": {
+            "index": 3,
+            "score": 10,
+            "text": "$A_i$等差$1$遞增，$B_i$等差$1$遞增",
+            "validators": []
+        },
+        "s4": {
+            "index": 4,
+            "score": 10,
+            "text": "$n = m\\leq 200$",
+            "validators": []
+        },
+        "s5": {
+            "index": 5,
+            "score": 15,
+            "text": "$A_i, B_i\\leq 100$",
+            "validators": []
+        },
+        "s6": {
+            "index": 6,
+            "score": 15,
+            "text": "$n = m$",
+            "validators": []
+        },
+        "s7": {
+            "index": 7,
+            "score": 15,
+            "text": "$n, m\\leq 200$",
+            "validators": []
+        },
         "full": {
             "index": 1,
             "score": 100,
