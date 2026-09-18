@@ -9,10 +9,10 @@
 | --- | --- | --- | --- | --- |
 | problem.json syntax | [:white_check_mark:](pA/problem.json) | [:white_check_mark:](pB/problem.json) | [:white_check_mark:](pC/problem.json) | [:white_check_mark:](pD/problem.json) |
 | subtasks.json syntax | [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
-| contest_name |  [:white_check_mark:](pA/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:white_check_mark:](pB/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
+| contest_name |  [:white_check_mark:](pA/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:white_check_mark:](pB/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:x:](pC/problem.json) | [:white_check_mark:](pD/problem.json)<br>115學年度上學期高一選修程式設計期中考 |
 | problem_label |  [:white_check_mark:](pA/problem.json) | [:white_check_mark:](pB/problem.json) | [:white_check_mark:](pC/problem.json) | [:white_check_mark:](pD/problem.json) |
-| name |  [:white_check_mark:](pA/problem.json)<br>LOVELALA | [:white_check_mark:](pB/problem.json)<br>INDEX_vs_DAWNMA | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
-| title |  [:white_check_mark:](pA/problem.json)<br>關於AIM擴散力場在特定波段下的增幅反應 | [:white_check_mark:](pB/problem.json)<br>以凡人之身對抗天命 | [:x:](pC/problem.json) | [:x:](pD/problem.json) |
+| name |  [:white_check_mark:](pA/problem.json)<br>LOVEYURI | [:white_check_mark:](pB/problem.json)<br>INDEX_vs_DAWNMA | [:x:](pC/problem.json) | [:white_check_mark:](pD/problem.json)<br>LOVEYURI |
+| title |  [:white_check_mark:](pA/problem.json)<br>關於AIM擴散力場在特定波段下的增幅反應 | [:white_check_mark:](pB/problem.json)<br>以凡人之身對抗天命 | [:x:](pC/problem.json) | [:white_check_mark:](pD/problem.json)<br>好難搞啊 |
 | memory_limit |  512 | 512 | 512 | 512 |
 | time_limit |  1.0 | 1.0 | 1.0 | 1.0 |
 | has_checker |  False | False | False | False |
@@ -21,8 +21,8 @@
 | validator | [:x:](pA/validator)<br>[validator.cpp](pA/validator/validator.cpp) | [:white_check_mark:](pB/validator) | [:x:](pC/validator)<br>[validator.cpp](pC/validator/validator.cpp) | [:x:](pD/validator)<br>[validator.cpp](pD/validator/validator.cpp) |
 | subtasks.json<br>global_validators / subtask_sensitive_validators |  [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
 | tests | [:x:](pA/tests)<br>[Auto build disabled](pA/gen/DISABLE_AUTO_BUILD) | [:white_check_mark:](pB/tests) | [:x:](pC/tests)<br>[Auto build disabled](pC/gen/DISABLE_AUTO_BUILD) | [:x:](pD/tests)<br>[Auto build disabled](pD/gen/DISABLE_AUTO_BUILD) |
-| statement/index.md | [:white_check_mark:](pA/statement/index.md) | [:white_check_mark:](pB/statement/index.md) | [:x:](pC/statement/index.md) | [:x:](pD/statement/index.md) |
-| statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:x:](pC/statement/index.pdf)<br>[Auto build disabled](pC/statement/DISABLE_AUTO_BUILD) | [:x:](pD/statement/index.pdf) |
+| statement/index.md | [:white_check_mark:](pA/statement/index.md) | [:white_check_mark:](pB/statement/index.md) | [:x:](pC/statement/index.md) | [:white_check_mark:](pD/statement/index.md) |
+| statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:x:](pC/statement/index.pdf)<br>[Auto build disabled](pC/statement/DISABLE_AUTO_BUILD) | [:white_check_mark:](pD/statement/index.pdf) |
 
 <!-- progress end -->
 
