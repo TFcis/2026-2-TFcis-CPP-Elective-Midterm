@@ -17,8 +17,13 @@ int main(int argc, char* argv[]) {
 		val = rnd.next(1, 65) * 1000;
 	else if (n == 5)
 		val = rnd.next(1, 650) * 100;
-	else
+	else if (n == 6)
 		val = rnd.next(1, 65535);
+	else if (n == 7)
+		val = rnd.next(1, 9) * 100;
+	else if (n == 8)
+		val = rnd.next(1, 99) * 100;
+
 	cout << val << '\n';
 
 	return 0;
