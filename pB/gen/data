@@ -1,8 +1,50 @@
 # see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
 # TODO
 @subtask samples
-manual example-1.in
+manual 0-01.in
+manual 0-02.in
+
+@subtask s1
+gen 1 a
+gen 1 b
+gen 1 c
+
+@subtask s2
+gen 2 are
+gen 2 aesrf
+gen 2 kpol
+
+@subtask s3
+gen 3 eafds
+gen 3 esafd
+gen 3 qerfokl
+gen 3 piodjfxgb
+gen 3 osipdngm
+
+@subtasak s4
+gen 4 sgfnj
+gen 4 sldfikgnm
+gen 4 slketmnfg
+gen 4 wseioj
+gen 4 qpieor
+
+@subtask s5
+gen 5 iposjert
+gen 5 peojr
+gen 5 steoihgj
+gen 5 tehsoi
+gen 5 qpoijeh
+gen 5 asdfgh
 
 @subtask full
-gen	20
-gen	30
+gen 6 seltgjdkfi
+gen 6 weoitrj
+gen 6 aoeisrjh
+gen 6 qporwe
+gen 6 qporwej
+gen 6 wqeirtjkl
+gen 6 qeipjor
+gen 6 ejpitfg
+gen 6 pqwiejr
+gen 6 teijwo
+gen 6 qwertgregdrfr
