@@ -1,5 +1,5 @@
 {
 	"correct.cpp": {
-		"verdict": "validator.cpp"
+		"verdict": "model_solution"
 	}
 }
