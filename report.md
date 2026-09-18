@@ -16,11 +16,11 @@
 | memory_limit |  512 | 512 | 512 | 512 |
 | time_limit |  1.0 | 1.0 | 1.0 | 1.0 |
 | has_checker |  False | False | False | False |
-| gen | [:x:](pA/gen)<br>[gen.cpp](pA/gen/gen.cpp)<br>[data](pA/gen/data) | [:x:](pB/gen)<br>[gen.cpp](pB/gen/gen.cpp)<br>[data](pB/gen/data) | [:x:](pC/gen)<br>[gen.cpp](pC/gen/gen.cpp)<br>[data](pC/gen/data) | [:x:](pD/gen)<br>[gen.cpp](pD/gen/gen.cpp)<br>[data](pD/gen/data) |
-| solution | [:x:](pA/solution)<br>[correct.cpp](pA/solution/correct.cpp) | [:x:](pB/solution)<br>[correct.cpp](pB/solution/correct.cpp) | [:x:](pC/solution)<br>[correct.cpp](pC/solution/correct.cpp) | [:x:](pD/solution)<br>[correct.cpp](pD/solution/correct.cpp) |
-| validator | [:x:](pA/validator)<br>[validator.cpp](pA/validator/validator.cpp) | [:x:](pB/validator)<br>[validator.cpp](pB/validator/validator.cpp) | [:x:](pC/validator)<br>[validator.cpp](pC/validator/validator.cpp) | [:x:](pD/validator)<br>[validator.cpp](pD/validator/validator.cpp) |
+| gen | [:x:](pA/gen)<br>[gen.cpp](pA/gen/gen.cpp)<br>[data](pA/gen/data) | [:white_check_mark:](pB/gen) | [:x:](pC/gen)<br>[gen.cpp](pC/gen/gen.cpp)<br>[data](pC/gen/data) | [:x:](pD/gen)<br>[gen.cpp](pD/gen/gen.cpp)<br>[data](pD/gen/data) |
+| solution | [:x:](pA/solution)<br>[correct.cpp](pA/solution/correct.cpp) | [:white_check_mark:](pB/solution) | [:x:](pC/solution)<br>[correct.cpp](pC/solution/correct.cpp) | [:x:](pD/solution)<br>[correct.cpp](pD/solution/correct.cpp) |
+| validator | [:x:](pA/validator)<br>[validator.cpp](pA/validator/validator.cpp) | [:white_check_mark:](pB/validator) | [:x:](pC/validator)<br>[validator.cpp](pC/validator/validator.cpp) | [:x:](pD/validator)<br>[validator.cpp](pD/validator/validator.cpp) |
 | subtasks.json<br>global_validators / subtask_sensitive_validators |  [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
-| tests | [:x:](pA/tests)<br>[Auto build disabled](pA/gen/DISABLE_AUTO_BUILD) | [:x:](pB/tests)<br>[Auto build disabled](pB/gen/DISABLE_AUTO_BUILD) | [:x:](pC/tests)<br>[Auto build disabled](pC/gen/DISABLE_AUTO_BUILD) | [:x:](pD/tests)<br>[Auto build disabled](pD/gen/DISABLE_AUTO_BUILD) |
+| tests | [:x:](pA/tests)<br>[Auto build disabled](pA/gen/DISABLE_AUTO_BUILD) | [:white_check_mark:](pB/tests) | [:x:](pC/tests)<br>[Auto build disabled](pC/gen/DISABLE_AUTO_BUILD) | [:x:](pD/tests)<br>[Auto build disabled](pD/gen/DISABLE_AUTO_BUILD) |
 | statement/index.md | [:white_check_mark:](pA/statement/index.md) | [:white_check_mark:](pB/statement/index.md) | [:x:](pC/statement/index.md) | [:x:](pD/statement/index.md) |
 | statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:x:](pC/statement/index.pdf)<br>[Auto build disabled](pC/statement/DISABLE_AUTO_BUILD) | [:x:](pD/statement/index.pdf)<br>[Auto build disabled](pD/statement/DISABLE_AUTO_BUILD) |
 
@@ -31,7 +31,7 @@
 
 | | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | 10<br>$n = m = 1$ | 100<br>無額外限制 | 10<br>$n = 1$ | 10<br>$A_i$等差$1$遞增，$B_i$等差$1$遞增 | 10<br>$n = m\leq 200$ | 15<br>$A_i, B_i\leq 100$ | 15<br>$n = m$ | 15<br>$n, m\leq 200$ |
+| A | 10<br>$n = m = 1$ | 10<br>$n = 1$ | 10<br>$A_i$等差$1$遞增，$B_i$等差$1$遞增 | 10<br>$n = m\leq 200$ | 15<br>$A_i, B_i\leq 100$ | 15<br>$n = m$ | 15<br>$n, m\leq 200$ | 0<br>無額外限制 |
 | B | 15<br>$n\leq 100$ | 15<br>$n\leq 1000$ | 15<br>$n\leq 10000$ | 15<br>$n$為1000的倍數 | 15<br>$n$為100的倍數 | 25<br>無額外限制 |
 | C | 100<br>無額外限制 |
 | D | 100<br>無額外限制 |
@@ -61,82 +61,62 @@
 | 85 | 462 |
 | 90 | 644 |
 | 95 | 644 |
-| 100 | 465 |
+| 100 | 464 |
 | 105 | 652 |
-| 110 | 460 |
-| 115 | 420 |
-| 120 | 467 |
-| 125 | 329 |
-| 130 | 360 |
-| 135 | 356 |
-| 140 | 457 |
-| 145 | 403 |
-| 150 | 652 |
-| 155 | 824 |
-| 160 | 723 |
-| 165 | 1353 |
-| 170 | 1196 |
-| 175 | 1348 |
-| 180 | 1956 |
-| 185 | 1387 |
-| 190 | 1932 |
-| 195 | 1932 |
-| 200 | 1389 |
-| 205 | 1956 |
-| 210 | 1356 |
-| 215 | 1212 |
-| 220 | 1365 |
-| 225 | 789 |
-| 230 | 888 |
-| 235 | 756 |
-| 240 | 645 |
-| 245 | 645 |
-| 250 | 756 |
-| 255 | 888 |
-| 260 | 789 |
-| 265 | 1365 |
-| 270 | 1212 |
-| 275 | 1356 |
-| 280 | 1956 |
-| 285 | 1389 |
-| 290 | 1932 |
-| 295 | 1932 |
-| 300 | 1387 |
-| 305 | 1956 |
-| 310 | 1348 |
-| 315 | 1196 |
-| 320 | 1353 |
-| 325 | 723 |
-| 330 | 824 |
-| 335 | 652 |
-| 340 | 403 |
-| 345 | 457 |
-| 350 | 356 |
-| 355 | 360 |
-| 360 | 329 |
-| 365 | 467 |
-| 370 | 420 |
-| 375 | 460 |
-| 380 | 652 |
-| 385 | 465 |
-| 390 | 644 |
-| 395 | 644 |
-| 400 | 462 |
-| 405 | 652 |
-| 410 | 448 |
-| 415 | 396 |
-| 420 | 449 |
-| 425 | 230 |
-| 430 | 264 |
-| 435 | 200 |
-| 440 | 94 |
-| 445 | 121 |
-| 450 | 52 |
-| 455 | 32 |
-| 460 | 33 |
-| 465 | 6 |
-| 470 | 8 |
-| 475 | 4 |
-| 485 | 1 |
+| 110 | 456 |
+| 115 | 412 |
+| 120 | 461 |
+| 125 | 296 |
+| 130 | 328 |
+| 135 | 304 |
+| 140 | 336 |
+| 145 | 309 |
+| 150 | 452 |
+| 155 | 560 |
+| 160 | 493 |
+| 165 | 904 |
+| 170 | 800 |
+| 175 | 900 |
+| 180 | 1304 |
+| 185 | 925 |
+| 190 | 1288 |
+| 195 | 1288 |
+| 200 | 925 |
+| 205 | 1304 |
+| 210 | 900 |
+| 215 | 800 |
+| 220 | 904 |
+| 225 | 493 |
+| 230 | 560 |
+| 235 | 452 |
+| 240 | 309 |
+| 245 | 336 |
+| 250 | 304 |
+| 255 | 328 |
+| 260 | 296 |
+| 265 | 461 |
+| 270 | 412 |
+| 275 | 456 |
+| 280 | 652 |
+| 285 | 464 |
+| 290 | 644 |
+| 295 | 644 |
+| 300 | 462 |
+| 305 | 652 |
+| 310 | 448 |
+| 315 | 396 |
+| 320 | 449 |
+| 325 | 230 |
+| 330 | 264 |
+| 335 | 200 |
+| 340 | 94 |
+| 345 | 121 |
+| 350 | 52 |
+| 355 | 32 |
+| 360 | 33 |
+| 365 | 6 |
+| 370 | 8 |
+| 375 | 4 |
+| 385 | 1 |
 
 <!-- scores end -->
