@@ -22,7 +22,7 @@
 | subtasks.json<br>global_validators / subtask_sensitive_validators |  [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
 | tests | [:x:](pA/tests)<br>[Auto build disabled](pA/gen/DISABLE_AUTO_BUILD) | [:white_check_mark:](pB/tests) | [:x:](pC/tests)<br>[Auto build disabled](pC/gen/DISABLE_AUTO_BUILD) | [:x:](pD/tests)<br>[Auto build disabled](pD/gen/DISABLE_AUTO_BUILD) |
 | statement/index.md | [:white_check_mark:](pA/statement/index.md) | [:white_check_mark:](pB/statement/index.md) | [:x:](pC/statement/index.md) | [:x:](pD/statement/index.md) |
-| statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:x:](pC/statement/index.pdf)<br>[Auto build disabled](pC/statement/DISABLE_AUTO_BUILD) | [:x:](pD/statement/index.pdf)<br>[Auto build disabled](pD/statement/DISABLE_AUTO_BUILD) |
+| statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:x:](pC/statement/index.pdf)<br>[Auto build disabled](pC/statement/DISABLE_AUTO_BUILD) | [:x:](pD/statement/index.pdf) |
 
 <!-- progress end -->
 
@@ -34,7 +34,7 @@
 | A | 10<br>$n = m = 1$ | 10<br>$n = 1$ | 10<br>$A_i$等差$1$遞增，$B_i$等差$1$遞增 | 10<br>$n = m\leq 200$ | 15<br>$A_i, B_i\leq 100$ | 15<br>$n = m$ | 15<br>$n, m\leq 200$ | 0<br>無額外限制 |
 | B | 15<br>$n\leq 100$ | 15<br>$n\leq 1000$ | 15<br>$n\leq 10000$ | 15<br>$n$為1000的倍數 | 15<br>$n$為100的倍數 | 25<br>無額外限制 |
 | C | 100<br>無額外限制 |
-| D | 100<br>無額外限制 |
+| D | 20<br>只出現`1 9`兩種牌 | 20<br>只出現`4 5 6`三種牌 | 20<br>每組3張牌的組合，最大值與最小值必定差2 | 20<br>每組牌以百位、十位、個位的順序看，必定為不嚴格遞增序列，例如:124 | 20<br>無額外限制 |
 
 <!-- subtasks end -->
 
@@ -45,76 +45,76 @@
 | --- | --- |
 | 10 | 4 |
 | 15 | 8 |
-| 20 | 6 |
+| 20 | 11 |
 | 25 | 33 |
-| 30 | 32 |
-| 35 | 52 |
-| 40 | 121 |
-| 45 | 94 |
-| 50 | 200 |
-| 55 | 264 |
-| 60 | 230 |
-| 65 | 449 |
-| 70 | 396 |
-| 75 | 448 |
-| 80 | 652 |
-| 85 | 462 |
-| 90 | 644 |
-| 95 | 644 |
-| 100 | 464 |
-| 105 | 652 |
-| 110 | 456 |
-| 115 | 412 |
-| 120 | 461 |
-| 125 | 296 |
-| 130 | 328 |
-| 135 | 304 |
-| 140 | 336 |
-| 145 | 309 |
-| 150 | 452 |
-| 155 | 560 |
-| 160 | 493 |
-| 165 | 904 |
-| 170 | 800 |
-| 175 | 900 |
-| 180 | 1304 |
-| 185 | 925 |
-| 190 | 1288 |
-| 195 | 1288 |
-| 200 | 925 |
-| 205 | 1304 |
-| 210 | 900 |
-| 215 | 800 |
-| 220 | 904 |
-| 225 | 493 |
-| 230 | 560 |
-| 235 | 452 |
-| 240 | 309 |
-| 245 | 336 |
-| 250 | 304 |
-| 255 | 328 |
-| 260 | 296 |
-| 265 | 461 |
-| 270 | 412 |
-| 275 | 456 |
-| 280 | 652 |
-| 285 | 464 |
-| 290 | 644 |
-| 295 | 644 |
-| 300 | 462 |
-| 305 | 652 |
-| 310 | 448 |
-| 315 | 396 |
-| 320 | 449 |
-| 325 | 230 |
-| 330 | 264 |
-| 335 | 200 |
-| 340 | 94 |
-| 345 | 121 |
-| 350 | 52 |
-| 355 | 32 |
+| 30 | 52 |
+| 35 | 92 |
+| 40 | 161 |
+| 45 | 259 |
+| 50 | 400 |
+| 55 | 604 |
+| 60 | 905 |
+| 65 | 1249 |
+| 70 | 1756 |
+| 75 | 2368 |
+| 80 | 3077 |
+| 85 | 3977 |
+| 90 | 4964 |
+| 95 | 6084 |
+| 100 | 7264 |
+| 105 | 8557 |
+| 110 | 9796 |
+| 115 | 11012 |
+| 120 | 12201 |
+| 125 | 13136 |
+| 130 | 13988 |
+| 135 | 14564 |
+| 140 | 14911 |
+| 145 | 15009 |
+| 150 | 14872 |
+| 155 | 14540 |
+| 160 | 14008 |
+| 165 | 13439 |
+| 170 | 12760 |
+| 175 | 12160 |
+| 180 | 11634 |
+| 185 | 11240 |
+| 190 | 11048 |
+| 195 | 11048 |
+| 200 | 11240 |
+| 205 | 11634 |
+| 210 | 12160 |
+| 215 | 12760 |
+| 220 | 13439 |
+| 225 | 14008 |
+| 230 | 14540 |
+| 235 | 14872 |
+| 240 | 15009 |
+| 245 | 14911 |
+| 250 | 14564 |
+| 255 | 13988 |
+| 260 | 13136 |
+| 265 | 12201 |
+| 270 | 11012 |
+| 275 | 9796 |
+| 280 | 8557 |
+| 285 | 7264 |
+| 290 | 6084 |
+| 295 | 4964 |
+| 300 | 3977 |
+| 305 | 3077 |
+| 310 | 2368 |
+| 315 | 1756 |
+| 320 | 1249 |
+| 325 | 905 |
+| 330 | 604 |
+| 335 | 400 |
+| 340 | 259 |
+| 345 | 161 |
+| 350 | 92 |
+| 355 | 52 |
 | 360 | 33 |
-| 365 | 6 |
+| 365 | 11 |
 | 370 | 8 |
 | 375 | 4 |
 | 385 | 1 |
