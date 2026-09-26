@@ -9,9 +9,33 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "subtask1": {
             "index": 1,
-            "score": 100,
+            "score": 20,
+            "text": "只出現`1 9`兩種牌",
+            "validators": []
+        },
+        "subtask2": {
+            "index": 2,
+            "score": 20,
+            "text": "只出現`4 5 6`三種牌",
+            "validators": []
+        },
+        "subtask3": {
+            "index": 3,
+            "score": 20,
+            "text": "每組3張牌的組合，最大值與最小值必定差2",
+            "validators": []
+        },
+        "subtask4": {
+            "index": 4,
+            "score": 20,
+            "text": "每組牌以百位、十位、個位的順序看，必定為不嚴格遞增序列，例如:124",
+            "validators": []
+        },
+        "full": {
+            "index": 5,
+            "score": 20,
             "text": "無額外限制",
             "validators": []
         }
