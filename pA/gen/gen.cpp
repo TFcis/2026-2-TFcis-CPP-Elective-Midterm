@@ -76,6 +76,42 @@ int main(int argc, char* argv[]) {
 		for (int i=0; i<m; i++)
 			b[i] = rnd.next(1, MAXN);
 	}
+	else if (mode == 9){
+		n = rnd.next(NMAX-5, NMAX), m = rnd.next(NMAX-5, NMAX);
+		a.resize(n), b.resize(m);
+		for (int i=0; i<n; i++)
+			a[i] = rnd.next(MAXN-20, MAXN);
+		for (int i=0; i<m; i++)
+			b[i] = rnd.next(MAXN-20, MAXN);
+	}
+	else if (mode == 10){
+		n = rnd.next(100, NMAX), m = rnd.next(1, n-50);
+		a.resize(n), b.resize(m);
+		for (int i=0; i<n-m; i++)
+			a[i] = rnd.next(1, MAXN);
+		a[n-m] = 548753;
+		int d = rnd.next(1, 100);
+		for (int i=n-m+1; i<n; i++)
+			a[i] = a[n-m] - d;
+		int ran = rnd.next(1, 100);
+		for (int i=0; i<m; i++)
+			b[i] = ran + i * d;
+	}
+	else if (mode == 11){
+		m = rnd.next(100, NMAX);
+		n = m - rnd.next(1, 100);
+		a.resize(n), b.resize(m);
+		int tar = rnd.next(0, n-1);
+		for (int i=0; i<n; i++){
+			if (i == tar)
+				a[i] = rnd.next(MAXN-3, MAXN);
+			else
+				a[i] = rnd.next(1, 3);
+		}
+		for (int i=0; i<m; i++){
+			b[i] = rnd.next(1, 3);
+		}
+	}
 	cout << n << ' ' << m << '\n';
 	for (int i=0; i<n; i++){
 		cout << a[i] << (i==n-1?'\n':' ');
