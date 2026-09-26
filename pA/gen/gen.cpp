@@ -76,6 +76,13 @@ int main(int argc, char* argv[]) {
 		for (int i=0; i<m; i++)
 			b[i] = rnd.next(1, MAXN);
 	}
+	cout << n << ' ' << m << '\n';
+	for (int i : a)
+		cout << i << ' ';
+	cout << '\n';
+	for (int i : b)
+		cout << i << ' ';
+	cout << '\n';
 	
 
 	return 0;
