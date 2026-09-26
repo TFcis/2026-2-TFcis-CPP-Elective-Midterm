@@ -92,10 +92,10 @@ int main(int argc, char* argv[]) {
 		a[n-m] = 548753;
 		int d = rnd.next(1, 100);
 		for (int i=n-m+1; i<n; i++)
-			a[i] = a[n-m] - d;
+			a[i] = a[n-m] + d;
 		int ran = rnd.next(1, 100);
 		for (int i=0; i<m; i++)
-			b[i] = ran - i * d;
+			b[i] = ran + i * d;
 	}
 	else if (mode == 11){
 		m = rnd.next(100, NMAX);
