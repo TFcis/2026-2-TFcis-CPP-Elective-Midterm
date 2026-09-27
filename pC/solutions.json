@@ -13,5 +13,72 @@
 			"s5": "incorrect",
 			"full": "incorrect"
 		}
+	},
+	"n2.cpp": {
+		"verdict": "time_limit_exceeded",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "time_limit_exceeded",
+			"s5": "time_limit_exceeded",
+			"full": "time_limit_exceeded"
+		}
+	},
+	"n3.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "correct",
+			"full": "incorrect"
+		}
+	},
+	"n4.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "correct",
+			"s1": "runtime_error",
+			"s2": "runtime_error",
+			"s3": "correct",
+			"s4": "runtime_error",
+			"s5": "runtime_error",
+			"full": "runtime_error"
+		}
+	},
+	"n5.cpp": {
+		"verdict": "time_limit_exceeded",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "time_limit_exceeded",
+			"s4": "correct",
+			"s5": "correct",
+			"full": "time_limit_exceeded"
+		}
+	},
+	"n6.cpp": {
+		"verdict": "time_limit_exceeded",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "correct",
+			"s5": "correct",
+			"full": "time_limit_exceeded"
+		}
+	},
+	"n7.cpp": {
+		"verdict": "time_limit_exceeded",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "correct",
+			"s5": "correct",
+			"full": "time_limit_exceeded"
+		}
 	}
 }

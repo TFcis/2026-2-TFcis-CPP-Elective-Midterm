@@ -10,9 +10,9 @@ int main(int argc, char* argv[]) {
 	int mode = atoi(argv[1]);
 	int n;
 	vector<int> arr;
-	if (mode == 1 || mode == 7)
+	if (mode == 1 || mode == 7 || mode == 14)
 		n = 1;
-	else if (mode == 2)
+	else if (mode == 2 || mode == 15)
 		n = rnd.next(2, 20);
 	else if (mode == 3 || mode == 6 || mode == 8 || mode == 12)
 		n = rnd.next(2, 65535);
@@ -51,6 +51,16 @@ int main(int argc, char* argv[]) {
 	else if (mode == 12){
 		for (int i = 0; i < n; i++){
 			arr[i] = rnd.next(999999991, 1000000000);
+		}
+	}
+	else if (mode == 14){
+		for (int i = 0; i < n; i++){
+			arr[i] = rnd.next(999999990, 1000000000);
+		}
+	}
+	else if(mode == 15){
+		for (int i = 0; i < n; i++){
+			arr[i] = rnd.next(999999980, 1000000000);
 		}
 	}
 	else{

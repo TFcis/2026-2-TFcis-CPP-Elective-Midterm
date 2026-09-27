@@ -10,7 +10,6 @@ signed main(){
         if (a < 1e6)
             p[a] = 1;
     }
-    sort (arr.begin(), arr.end());
     for (int i=2; i<1e6; i++){
         if (p[i] == 0){
             cout << i << '\n';
