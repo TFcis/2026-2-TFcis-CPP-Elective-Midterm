@@ -9,9 +9,39 @@
             "text": "範例輸入輸出",
             "validators": []
         },
-        "full": {
+        "s1": {
             "index": 1,
-            "score": 100,
+            "score": 15,
+            "text": "$n = 1$",
+            "validators": []
+        },
+        "s2": {
+            "index": 2,
+            "score": 15,
+            "text": "$n \\leq 20$",
+            "validators": []
+        },
+        "s3": {
+            "index": 3,
+            "score": 15,
+            "text": "$A_i$ <= 65535",
+            "validators": []
+        },
+        "s4": {
+            "index": 4,
+            "score": 15,
+            "text": "$n \\leq 200$",
+            "validators": []
+        },
+        "s5": {
+            "index": 5,
+            "score": 20,
+            "text": "$n \\leq 1000$",
+            "validators": []
+        },
+        "full": {
+            "index": 6,
+            "score": 20,
             "text": "無額外限制",
             "validators": []
         }
