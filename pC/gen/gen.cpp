@@ -10,26 +10,30 @@ int main(int argc, char* argv[]) {
 	int mode = atoi(argv[1]);
 	int n;
 	vector<int> arr;
-	if (mode == 1)
+	if (mode == 1 || mode == 7)
 		n = 1;
 	else if (mode == 2)
-		n = rnd.next(1, 20);
+		n = rnd.next(2, 20);
 	else if (mode == 3 || mode == 6)
-		n = rnd.next(1, 65535);
+		n = rnd.next(2, 65535);
 	else if (mode == 4)
-		n = rnd.next(1, 200);
+		n = rnd.next(2, 200);
 	else if (mode == 5)
-		n = rnd.next(1, 1000);
+		n = rnd.next(2, 1000);
 
 	arr.resize(n);
+	if (mode == 7){
+		cout << 1 << '\n' << 2 << '\n';
+		return 0;
+	}
 	for (int i = 0; i < min(n, 20); i++){
-		arr[i] = rnd.next(1, 20);
+		arr[i] = rnd.next(2, 20);
 	}
 	for (int i = min(n, 20); i < n; i++){
 		if (mode == 3)
-			arr[i] = rnd.next(1, 65535);
+			arr[i] = rnd.next(2, 65535);
 		else
-			arr[i] = rnd.next(1, 1000000000);
+			arr[i] = rnd.next(2, 1000000000);
 	}
 	shuffle(arr.begin(), arr.end(), rng);
 	cout << n << '\n';
