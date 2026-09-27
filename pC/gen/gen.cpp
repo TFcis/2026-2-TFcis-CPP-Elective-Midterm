@@ -53,14 +53,16 @@ int main(int argc, char* argv[]) {
 			arr[i] = rnd.next(999999991, 1000000000);
 		}
 	}
-	for (int i = 0; i < min(n, 20); i++){
-		arr[i] = rnd.next(2, 20);
-	}
-	for (int i = min(n, 20); i < n; i++){
-		if (mode == 3)
-			arr[i] = rnd.next(2, 65535);
-		else
-			arr[i] = rnd.next(2, 1000000000);
+	else{
+		for (int i = 0; i < min(n, 20); i++){
+			arr[i] = rnd.next(2, 20);
+		}
+		for (int i = min(n, 20); i < n; i++){
+			if (mode == 3)
+				arr[i] = rnd.next(2, 65535);
+			else
+				arr[i] = rnd.next(2, 1000000000);
+		}
 	}
 	shuffle(arr.begin(), arr.end(), rng);
 	cout << n << '\n';
