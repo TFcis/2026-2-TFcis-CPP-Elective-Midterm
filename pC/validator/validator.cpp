@@ -8,6 +8,7 @@ int main(int argc, char* argv[]) {
 	// about testlib, see https://codeforces.com/blog/entry/18426
 
 	int n = inf.readInt(1, MAXN, "n");
+	inf.readEoln();
 	for (int i = 0; i < n; i++) {
 		inf.readInt(1, MAXA, "a[i]");
 		if (i != n-1)
