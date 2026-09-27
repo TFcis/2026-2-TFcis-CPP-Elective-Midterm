@@ -12,7 +12,7 @@ signed main(){
     }
     sort (arr.begin(), arr.end());
     for (int i=2; i<1e6; i++){
-        if (p[a] == 0){
+        if (p[i] == 0){
             cout << i << '\n';
             return 0;
         }

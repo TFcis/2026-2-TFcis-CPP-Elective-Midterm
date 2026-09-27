@@ -16,9 +16,9 @@ int main(int argc, char* argv[]) {
 		n = rnd.next(2, 20);
 	else if (mode == 3 || mode == 6 || mode == 8 || mode == 12)
 		n = rnd.next(2, 65535);
-	else if (mode == 4 || mode == 9)
+	else if (mode == 4 || mode == 9 || mode == 14)
 		n = rnd.next(2, 200);
-	else if (mode == 5 || mode == 10)
+	else if (mode == 5 || mode == 10 || mode == 13)
 		n = rnd.next(2, 1000);
 	else if (mode == 11)
 		n = rnd.next(65525, 65535);
@@ -28,7 +28,7 @@ int main(int argc, char* argv[]) {
 		cout << 1 << '\n' << 2 << '\n';
 		return 0;
 	}
-	else if (mode == 8){
+	else if (mode == 8 || mode == 13 || mode == 14){
 		for (int i = 0; i < n; i++){
 			arr[i] = i + 2;
 		}
