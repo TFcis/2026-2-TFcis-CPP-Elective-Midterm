@@ -3,6 +3,21 @@
 using namespace std;
 mt19937_64 rng(random_device{}());
 
+vector<int> get_primes(int n) {
+    int limit = (n < 6) ? 15 : (int)(n * (log(n) + log(log(n)))) + 100;
+    vector<bool> isPrime(limit + 1, true);
+    vector<int> primes;
+    for (int p = 2; p * p <= limit; p++) {
+        if (isPrime[p]) {
+            for (int i = p * p; i <= limit; i += p) isPrime[i] = false;
+        }
+    }
+    for (int p = 2; p <= limit && primes.size() < (size_t)n; p++) {
+        if (isPrime[p]) primes.push_back(p);
+    }
+    return primes;
+}
+
 int main(int argc, char* argv[]) {
 	registerGen(argc, argv, 1);
 	// about testlib, see https://codeforces.com/blog/entry/18291
@@ -12,13 +27,13 @@ int main(int argc, char* argv[]) {
 	vector<int> arr;
 	if (mode == 1 || mode == 7 || mode == 14)
 		n = 1;
-	else if (mode == 2 || mode == 15)
+	else if (mode == 2 || mode == 15 || mode == 16)
 		n = rnd.next(2, 20);
-	else if (mode == 3 || mode == 6 || mode == 8 || mode == 12)
+	else if (mode == 3 || mode == 6 || mode == 8 || mode == 12 || mode == 19)
 		n = rnd.next(2, 65535);
-	else if (mode == 4 || mode == 9 || mode == 14)
+	else if (mode == 4 || mode == 9 || mode == 14 || mode == 17)
 		n = rnd.next(2, 200);
-	else if (mode == 5 || mode == 10 || mode == 13)
+	else if (mode == 5 || mode == 10 || mode == 13 || mode == 18)
 		n = rnd.next(2, 1000);
 	else if (mode == 11)
 		n = rnd.next(65525, 65535);
@@ -62,6 +77,16 @@ int main(int argc, char* argv[]) {
 		for (int i = 0; i < n; i++){
 			arr[i] = rnd.next(999999980, 1000000000);
 		}
+	}
+	else if(mode == 16){
+		n = 20;
+		arr.resize(n);
+		for (int i = 0; i < n; i++){
+			arr[i] = rnd.next(2, 10);
+		}
+	}
+	else if (mode == 17 || mode == 18 || mode == 19){
+		arr = get_primes(n);
 	}
 	else{
 		for (int i = 0; i < min(n, 20); i++){

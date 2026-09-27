@@ -1,54 +1,40 @@
 #include <iostream>
 #include <vector>
+#include <algorithm>
 
 using namespace std;
 
-// 1. O(sqrt(x)) 判斷單一數字 x 是否為質數
-bool isPrime(int x) {
-    if (x < 2) return false;
-    for (int i = 2; i * i <= x; i++) {
-        if (x % i == 0) return false;
-    }
-    return true;
-}
+// 答案 k 一定會落在 10^6 以內
+const int MAXK = 1000000;
+bool is_covered[MAXK + 5];
 
 int main() {
-    // 優化 I/O 速度
+    // 優化標準輸入輸出流
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
     int n;
     if (!(cin >> n)) return 0;
 
-    vector<int> A(n);
     for (int i = 0; i < n; i++) {
-        cin >> A[i];
+        long long a;
+        cin >> a;
+
+        // 窮舉所有小於 MAXK 的 k，檢查 k 是否為 a 的因數
+        // 為了讓全測資 (N = 65535) TLE，這裡對每一個 A_i 都做 O(MAXK) 的檢查
+        int limit = min((long long)MAXK, a);
+        for (int k = 2; k <= limit; k++) {
+            if (a % k == 0) {
+                is_covered[k] = true;
+            }
+        }
     }
 
-    // 2. 從 k = 2 開始從小到大枚舉
-    // 最多只會檢查到第 N+1 個質數 (<= 825,929)，所以 1,000,000 的上界絕對安全
-    for (int k = 2; k <= 1000000; k++) {
-        
-        // 只針對質數 k 進行檢查
-        if (isPrime(k)) {
-            bool has_multiple = false;
-            
-            // 檢查 A 中是否有任何元素是 k 的倍數
-            for (int i = 0; i < n; i++) {
-                // 【關鍵優化】：如果 A[i] < k，它絕對不可能是 k 的倍數，直接跳過
-                if (A[i] < k) continue; 
-                
-                if (A[i] % k == 0) {
-                    has_multiple = true;
-                    break; // 只要找到一個倍數，這個 k 就不符合條件
-                }
-            }
-
-            // 如果 A 中沒有任何元素是 k 的倍數，k 就是答案！
-            if (!has_multiple) {
-                cout << k << "\n";
-                return 0; // 找到第一個就結束
-            }
+    // 找出最小且未被任何 A_i 整除的正整數 k (k >= 2)
+    for (int k = 2; k <= MAXK; k++) {
+        if (!is_covered[k]) {
+            cout << k << "\n";
+            break;
         }
     }
 

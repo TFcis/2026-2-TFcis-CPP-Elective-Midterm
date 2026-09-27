@@ -7,8 +7,8 @@ signed main(){
     for (int i=0; i<n; i++){
         cin >> arr[i];
     }
-    bool f = 1;
     for (int i=2; i<1e6; i++){
+        bool f = 1;
         for (int j : arr){
             if (j % i == 0){
                 f = 0;

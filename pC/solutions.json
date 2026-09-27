@@ -20,7 +20,7 @@
 			"samples": "correct",
 			"s1": "correct",
 			"s2": "correct",
-			"s3": "correct",
+			"s3": "time_limit",
 			"s4": "time_limit",
 			"s5": "time_limit",
 			"full": "time_limit"
@@ -30,6 +30,11 @@
 		"verdict": "incorrect",
 		"except":{
 			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "incorrect",
+			"s5": "incorrect",
 			"full": "incorrect"
 		}
 	},
@@ -37,7 +42,7 @@
 		"verdict": "incorrect",
 		"except":{
 			"samples": "correct",
-			"s1": "runtime_error",
+			"s1": "correct",
 			"s2": "runtime_error",
 			"s3": "correct",
 			"s4": "runtime_error",
@@ -50,7 +55,7 @@
 		"except":{
 			"samples": "correct",
 			"s1": "correct",
-			"s2": "correct",
+			"s2": "runtime_error",
 			"s3": "time_limit",
 			"s4": "correct",
 			"s5": "correct",
