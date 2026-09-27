@@ -24,7 +24,7 @@
         "s3": {
             "index": 3,
             "score": 15,
-            "text": "$A_i$\\leq 65535",
+            "text": "$A_i\\leq 65535$",
             "validators": []
         },
         "s4": {
