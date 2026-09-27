@@ -14,17 +14,44 @@ int main(int argc, char* argv[]) {
 		n = 1;
 	else if (mode == 2)
 		n = rnd.next(2, 20);
-	else if (mode == 3 || mode == 6)
+	else if (mode == 3 || mode == 6 || mode == 8 || mode == 12)
 		n = rnd.next(2, 65535);
-	else if (mode == 4)
+	else if (mode == 4 || mode == 9)
 		n = rnd.next(2, 200);
-	else if (mode == 5)
+	else if (mode == 5 || mode == 10)
 		n = rnd.next(2, 1000);
+	else if (mode == 11)
+		n = rnd.next(65525, 65535);
 
 	arr.resize(n);
 	if (mode == 7){
 		cout << 1 << '\n' << 2 << '\n';
 		return 0;
+	}
+	else if (mode == 8){
+		for (int i = 0; i < n; i++){
+			arr[i] = i + 2;
+		}
+	}
+	else if (mode == 9){
+		for (int i = 0; i < n; i++){
+			arr[i] = 2 + i + rnd.next(0, 1);
+		}
+	}
+	else if (mode == 10){
+		for (int i = 0; i < n; i++){
+			arr[i] = 2 + i + rnd.next(0, 1);
+		}
+	}
+	else if (mode == 11){
+		for (int i = 0; i < n; i++){
+			arr[i] = 2 + i + rnd.next(0, 2);
+		}
+	}
+	else if (mode == 12){
+		for (int i = 0; i < n; i++){
+			arr[i] = rnd.next(999999991, 1000000000);
+		}
 	}
 	for (int i = 0; i < min(n, 20); i++){
 		arr[i] = rnd.next(2, 20);
