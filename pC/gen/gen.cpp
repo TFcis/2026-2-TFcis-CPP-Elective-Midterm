@@ -35,15 +35,15 @@ int main(int argc, char* argv[]) {
 		n = rnd.next(2, 200);
 	else if (mode == 5 || mode == 10 || mode == 13 || mode == 18)
 		n = rnd.next(2, 1000);
-	else if (mode == 11)
-		n = rnd.next(65525, 65535);
+	else if (mode == 11 || mode == 20)
+		n = rnd.next(65525, 65533);
 
 	arr.resize(n);
 	if (mode == 7){
 		cout << 1 << '\n' << 2 << '\n';
 		return 0;
 	}
-	else if (mode == 8 || mode == 13 || mode == 14){
+	else if (mode == 8 || mode == 13 || mode == 14 || mode == 20){
 		for (int i = 0; i < n; i++){
 			arr[i] = i + 2;
 		}
