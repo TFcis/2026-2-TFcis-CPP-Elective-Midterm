@@ -1,85 +1,779 @@
 correct.cpp
 solution            compile[OK]
-0-01                sol[OK]    0.010     check[OK]        1  [Correct]               
-1-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+0-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.009     check[OK]        1  [Correct]               
 1-02                sol[OK]    0.009     check[OK]        1  [Correct]               
-1-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.010     check[OK]        1  [Correct]               
 1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.010     check[OK]        1  [Correct]               
 2-01                sol[OK]    0.010     check[OK]        1  [Correct]               
 2-02                sol[OK]    0.010     check[OK]        1  [Correct]               
-2-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.010     check[OK]        1  [Correct]               
 2-04                sol[OK]    0.009     check[OK]        1  [Correct]               
-2-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-05                sol[OK]    0.010     check[OK]        1  [Correct]               
 2-06                sol[OK]    0.009     check[OK]        1  [Correct]               
 2-07                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-09                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.010     check[OK]        1  [Correct]               
 3-01                sol[OK]    0.030     check[OK]        1  [Correct]               
 3-02                sol[OK]    0.027     check[OK]        1  [Correct]               
-3-03                sol[OK]    0.022     check[OK]        1  [Correct]               
-3-04                sol[OK]    0.026     check[OK]        1  [Correct]               
-3-05                sol[OK]    0.012     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.023     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.027     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.013     check[OK]        1  [Correct]               
 4-01                sol[OK]    0.010     check[OK]        1  [Correct]               
 4-02                sol[OK]    0.010     check[OK]        1  [Correct]               
 4-03                sol[OK]    0.010     check[OK]        1  [Correct]               
-4-04                sol[OK]    0.010     check[OK]        1  [Correct]               
-4-05                sol[OK]    0.010     check[OK]        1  [Correct]               
-4-06                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-05                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-06                sol[OK]    0.009     check[OK]        1  [Correct]               
 4-07                sol[OK]    0.011     check[OK]        1  [Correct]               
 4-08                sol[OK]    0.010     check[OK]        1  [Correct]               
 4-09                sol[OK]    0.011     check[OK]        1  [Correct]               
-4-10                sol[OK]    0.010     check[OK]        1  [Correct]               
-5-01                sol[OK]    0.010     check[OK]        1  [Correct]               
-5-02                sol[OK]    0.010     check[OK]        1  [Correct]               
-5-03                sol[OK]    0.010     check[OK]        1  [Correct]               
-5-04                sol[OK]    0.010     check[OK]        1  [Correct]               
-5-05                sol[OK]    0.010     check[OK]        1  [Correct]               
-5-06                sol[OK]    0.011     check[OK]        1  [Correct]               
-5-07                sol[OK]    0.011     check[OK]        1  [Correct]               
-5-08                sol[OK]    0.011     check[OK]        1  [Correct]               
-5-09                sol[OK]    0.011     check[OK]        1  [Correct]               
-5-10                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-10                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-11                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-12                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-13                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-14                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-02                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-03                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-04                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-05                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-06                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-07                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-08                sol[OK]    0.010     check[OK]        1  [Correct]               
+5-09                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-10                sol[OK]    0.012     check[OK]        1  [Correct]               
 5-11                sol[OK]    0.011     check[OK]        1  [Correct]               
-6-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-12                sol[OK]    0.010     check[OK]        1  [Correct]               
+5-13                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-14                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-15                sol[OK]    0.010     check[OK]        1  [Correct]               
+6-01                sol[OK]    0.010     check[OK]        1  [Correct]               
 6-02                sol[OK]    0.027     check[OK]        1  [Correct]               
-6-03                sol[OK]    0.018     check[OK]        1  [Correct]               
+6-03                sol[OK]    0.017     check[OK]        1  [Correct]               
 6-04                sol[OK]    0.013     check[OK]        1  [Correct]               
-6-05                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-06                sol[OK]    0.035     check[OK]        1  [Correct]               
+6-05                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.029     check[OK]        1  [Correct]               
 6-07                sol[OK]    0.015     check[OK]        1  [Correct]               
 6-08                sol[OK]    0.030     check[OK]        1  [Correct]               
-6-09                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-09                sol[OK]    0.021     check[OK]        1  [Correct]               
 6-10                sol[OK]    0.018     check[OK]        1  [Correct]               
 6-11                sol[OK]    0.023     check[OK]        1  [Correct]               
-6-12                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-12                sol[OK]    0.029     check[OK]        1  [Correct]               
 6-13                sol[OK]    0.013     check[OK]        1  [Correct]               
-6-14                sol[OK]    0.021     check[OK]        1  [Correct]               
-6-15                sol[OK]    0.027     check[OK]        1  [Correct]               
-6-16                sol[OK]    0.024     check[OK]        1  [Correct]               
-6-17                sol[OK]    0.032     check[OK]        1  [Correct]               
-6-18                sol[OK]    0.026     check[OK]        1  [Correct]               
+6-14                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-15                sol[OK]    0.026     check[OK]        1  [Correct]               
+6-16                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-17                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-18                sol[OK]    0.027     check[OK]        1  [Correct]               
 6-19                sol[OK]    0.020     check[OK]        1  [Correct]               
 6-20                sol[OK]    0.025     check[OK]        1  [Correct]               
-6-21                sol[OK]    0.035     check[OK]        1  [Correct]               
-6-22                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-23                sol[OK]    0.011     check[OK]        1  [Correct]               
-6-24                sol[OK]    0.018     check[OK]        1  [Correct]               
-6-25                sol[OK]    0.024     check[OK]        1  [Correct]               
-6-26                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-27                sol[OK]    0.018     check[OK]        1  [Correct]               
-6-28                sol[OK]    0.017     check[OK]        1  [Correct]               
-6-29                sol[OK]    0.033     check[OK]        1  [Correct]               
-6-30                sol[OK]    0.035     check[OK]        1  [Correct]               
-6-31                sol[OK]    0.022     check[OK]        1  [Correct]               
-6-32                sol[OK]    0.024     check[OK]        1  [Correct]               
+6-21                sol[OK]    0.013     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-23                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-24                sol[OK]    0.011     check[OK]        1  [Correct]               
+6-25                sol[OK]    0.019     check[OK]        1  [Correct]               
+6-26                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-27                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-28                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-29                sol[OK]    0.016     check[OK]        1  [Correct]               
+6-30                sol[OK]    0.017     check[OK]        1  [Correct]               
+6-31                sol[OK]    0.034     check[OK]        1  [Correct]               
+6-32                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-33                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-34                sol[OK]    0.024     check[OK]        1  [Correct]               
 samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
-s1                  [4/4 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
-s2                  [7/7 tests]    [Correct]             [15/15 pts]    [match with expected]             2-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s2                  [10/10 tests]  [Correct]             [15/15 pts]    [match with expected]             2-01
 s3                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             3-01
-s4                  [10/10 tests]  [Correct]             [15/15 pts]    [match with expected]             4-01
-s5                  [11/11 tests]  [Correct]             [20/20 pts]    [match with expected]             5-01
-full                [32/32 tests]  [Correct]             [20/20 pts]    [match with expected]             6-01
+s4                  [14/14 tests]  [Correct]             [15/15 pts]    [match with expected]             4-01
+s5                  [15/15 tests]  [Correct]             [20/20 pts]    [match with expected]             5-01
+full                [34/34 tests]  [Correct]             [20/20 pts]    [match with expected]             6-01
 
 Subtask summary
 100/100 pts
 
 Finished.
+
+n1.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+1-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-09                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.009     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.023     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-02                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-03                sol[OK]    0.018     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-04                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-05                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-05                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-10                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-11                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-12                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-13                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-14                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-02                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-03                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-06                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-09                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-10                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-11                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-12                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-13                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-14                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-15                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-02                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-03                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-04                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-05                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-07                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-08                sol[OK]    0.026     check[OK]        1  [Correct]               
+6-09                sol[OK]    0.020     check[OK]        1  [Correct]               
+6-10                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-11                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-12                sol[OK]    0.028     check[OK]        1  [Correct]               
+6-13                sol[OK]    0.011     check[OK]        1  [Correct]               
+6-14                sol[OK]    0.018     check[OK]        1  [Correct]               
+6-15                sol[OK]    0.024     check[OK]        1  [Correct]               
+6-16                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-17                sol[OK]    0.022     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-18                sol[OK]    0.022     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-19                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-20                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-21                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-23                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-24                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-25                sol[OK]    0.016     check[OK]        1  [Correct]               
+6-26                sol[OK]    0.021     check[OK]        1  [Correct]               
+6-27                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-28                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-29                sol[OK]    0.015     check[OK]        1  [Correct]               
+6-30                sol[OK]    0.015     check[OK]        1  [Correct]               
+6-31                sol[OK]    0.028     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-32                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-33                sol[OK]    0.019     check[OK]        1  [Correct]               
+6-34                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+samples             [1/1 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s2                  [10/10 tests]  [Correct]             [15/15 pts]    [expected: incorrect]             2-01
+s3                  [5/5 tests]    [Wrong Answer]        [0/15 pts]     [match with expected]             3-01
+s4                  [14/14 tests]  [Wrong Answer]        [0/15 pts]     [match with expected]             4-05
+s5                  [15/15 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             5-02
+full                [34/34 tests]  [Wrong Answer]        [0/20 pts]     [match with expected]             6-03
+
+Subtask summary
+30/100 pts
+
+Finished.
+
+n2.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.019     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+1-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-01                sol[OK]    0.039     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-02                sol[OK]    0.051     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-03                sol[OK]    0.027     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-04                sol[OK]    0.032     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-05                sol[OK]    0.025     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-06                sol[OK]    0.039     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-07                sol[OK]    0.032     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-08                sol[OK]    0.041     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-09                sol[OK]    0.027     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-10                sol[OK]    0.056     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-01                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+3-02                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+3-03                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+3-04                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+3-05                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+4-01                sol[OK]    0.494     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-02                sol[OK]    0.209     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-03                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-04                sol[OK]    0.075     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-05                sol[OK]    0.221     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-06                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-07                sol[OK]    0.077     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-08                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-09                sol[OK]    0.228     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-10                sol[OK]    0.072     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-11                sol[OK]    0.019     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-12                sol[OK]    0.439     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-13                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-14                sol[OK]    0.480     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-01                sol[FAIL]  1.918     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-02                sol[FAIL]  1.006     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-03                sol[FAIL]  1.977     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-04                sol[FAIL]  1.548     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-05                sol[FAIL]  2.311     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-06                sol[FAIL]  1.857     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-07                sol[FAIL]  1.428     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-08                sol[FAIL]  1.192     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-09                sol[OK]    0.837     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-10                sol[FAIL]  1.024     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-11                sol[OK]    0.179     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-12                sol[OK]    0.989     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-13                sol[FAIL]  2.202     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+5-14                sol[OK]    0.048     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-15                sol[OK]    0.138     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-01                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-02                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-03                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-04                sol[FAIL]  3.002     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-05                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-06                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-07                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-08                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-09                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-10                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-11                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-12                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-13                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-14                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-15                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-16                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-17                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-18                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-19                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-20                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-21                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-22                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-23                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-24                sol[FAIL]  2.730     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
+6-25                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-26                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-27                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-28                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-29                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-30                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-31                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-32                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-33                sol[FAIL]  3.004     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+6-34                sol[FAIL]  3.005     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
+samples             [1/1 tests]    [Wrong Answer]        [0/0 pts]      [expected: correct]               0-01
+s1                  [5/5 tests]    [Wrong Answer]        [0/15 pts]     [expected: correct]               1-03
+s2                  [10/10 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               2-01
+s3                  [5/5 tests]    [Time Limit Exceeded] [0/15 pts]     [expected: correct]               3-01
+
+Subtask summary
+
+Terminated.
+
+n3.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.008     check[OK]        1  [Correct]               
+2-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-09                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.008     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.026     check[OK]        1  [Correct]               
+3-02                sol[OK]    0.024     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.019     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.023     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-02                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-03                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-08                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-10                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-11                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-12                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-13                sol[OK]    0.008     check[OK]        1  [Correct]               
+4-14                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-09                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-10                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-11                sol[OK]    0.008     check[OK]        1  [Correct]               
+5-12                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-13                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-14                sol[OK]    0.008     check[OK]        1  [Correct]               
+5-15                sol[OK]    0.008     check[OK]        1  [Correct]               
+6-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+6-02                sol[OK]    0.025     check[OK]        1  [Correct]               
+6-03                sol[OK]    0.016     check[OK]        1  [Correct]               
+6-04                sol[OK]    0.011     check[OK]        1  [Correct]               
+6-05                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-07                sol[OK]    0.012     check[OK]        1  [Correct]               
+6-08                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-09                sol[OK]    0.020     check[OK]        1  [Correct]               
+6-10                sol[OK]    0.017     check[OK]        1  [Correct]               
+6-11                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-12                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-13                sol[OK]    0.012     check[OK]        1  [Correct]               
+6-14                sol[OK]    0.020     check[OK]        1  [Correct]               
+6-15                sol[OK]    0.024     check[OK]        1  [Correct]               
+6-16                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-17                sol[OK]    0.025     check[OK]        1  [Correct]               
+6-18                sol[OK]    0.024     check[OK]        1  [Correct]               
+6-19                sol[OK]    0.018     check[OK]        1  [Correct]               
+6-20                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-21                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-23                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-24                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-25                sol[OK]    0.017     check[OK]        1  [Correct]               
+6-26                sol[OK]    0.023     check[OK]        1  [Correct]               
+6-27                sol[OK]    0.024     check[OK]        1  [Correct]               
+6-28                sol[OK]    0.028     check[OK]        1  [Correct]               
+6-29                sol[OK]    0.016     check[OK]        1  [Correct]               
+6-30                sol[OK]    0.017     check[OK]        1  [Correct]               
+6-31                sol[OK]    0.032     check[OK]        1  [Correct]               
+6-32                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-33                sol[OK]    0.021     check[OK]        1  [Correct]               
+6-34                sol[OK]    0.022     check[OK]        1  [Correct]               
+samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [expected: incorrect]             1-01
+s2                  [10/10 tests]  [Correct]             [15/15 pts]    [expected: incorrect]             2-01
+s3                  [5/5 tests]    [Correct]             [15/15 pts]    [expected: incorrect]             3-01
+s4                  [14/14 tests]  [Correct]             [15/15 pts]    [expected: incorrect]             4-01
+s5                  [15/15 tests]  [Correct]             [20/20 pts]    [expected: incorrect]             5-01
+full                [34/34 tests]  [Correct]             [20/20 pts]    [expected: incorrect]             6-01
+
+Subtask summary
+100/100 pts
+
+Finished.
+
+n4.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.011     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.011     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-04                sol[FAIL]  0.127     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-05                sol[OK]    0.011     check[OK]        1  [Correct]               
+2-06                sol[FAIL]  0.124     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-07                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-08                sol[FAIL]  0.134     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-09                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.011     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.030     check[OK]        1  [Correct]               
+3-02                sol[OK]    0.027     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.023     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.027     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.016     check[OK]        1  [Correct]               
+4-01                sol[FAIL]  0.132     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-02                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-03                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-05                sol[FAIL]  0.138     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-06                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-10                sol[FAIL]  0.124     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-11                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-12                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-13                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-14                sol[FAIL]  0.126     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-01                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-02                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-03                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-04                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-05                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-06                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-07                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-08                sol[FAIL]  0.124     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-09                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-10                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-11                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-12                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-13                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-14                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-15                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-02                sol[FAIL]  0.138     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-03                sol[FAIL]  0.129     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-04                sol[FAIL]  0.127     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-05                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-07                sol[OK]    0.015     check[OK]        1  [Correct]               
+6-08                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-09                sol[FAIL]  0.137     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-10                sol[FAIL]  0.134     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-11                sol[FAIL]  0.142     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-12                sol[FAIL]  0.146     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-13                sol[FAIL]  0.127     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-14                sol[FAIL]  0.138     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-15                sol[FAIL]  0.137     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-16                sol[FAIL]  0.136     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-17                sol[OK]    0.028     check[OK]        1  [Correct]               
+6-18                sol[FAIL]  0.138     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-19                sol[FAIL]  0.132     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-20                sol[FAIL]  0.140     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-21                sol[OK]    0.013     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-23                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-24                sol[FAIL]  0.130     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-25                sol[FAIL]  0.135     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-26                sol[FAIL]  0.140     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-27                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-28                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-29                sol[FAIL]  0.135     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-30                sol[FAIL]  0.133     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-31                sol[FAIL]  0.167     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-32                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-33                sol[FAIL]  0.134     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-34                sol[FAIL]  0.140     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [expected: runtime_error]         1-01
+s2                  [10/10 tests]  [Runtime Error]       [0/15 pts]     [match with expected]             2-04
+s3                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             3-01
+s4                  [14/14 tests]  [Runtime Error]       [0/15 pts]     [match with expected]             4-01
+s5                  [15/15 tests]  [Runtime Error]       [0/20 pts]     [match with expected]             5-01
+full                [34/34 tests]  [Runtime Error]       [0/20 pts]     [match with expected]             6-02
+
+Subtask summary
+30/100 pts
+
+Finished.
+
+n5.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.010     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.011     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-04                sol[FAIL]  0.133     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-05                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-06                sol[FAIL]  0.125     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-07                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-08                sol[FAIL]  0.130     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-09                sol[OK]    0.010     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.011     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.030     check[OK]        1  [Correct]               
+3-02                sol[OK]    0.027     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.023     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.028     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.013     check[OK]        1  [Correct]               
+4-01                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-02                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-05                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.011     check[OK]        1  [Correct]               
+4-10                sol[FAIL]  0.124     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-11                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-12                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-13                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-14                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-01                sol[FAIL]  0.124     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-02                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-03                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-04                sol[FAIL]  0.122     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-05                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-06                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-07                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-08                sol[FAIL]  0.126     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-09                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-10                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-11                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-12                sol[FAIL]  0.125     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-13                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-14                sol[OK]    0.011     check[OK]        1  [Correct]               
+5-15                sol[FAIL]  0.124     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-02                sol[FAIL]  0.388     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-03                sol[FAIL]  0.173     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-04                sol[FAIL]  0.128     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-05                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-07                sol[OK]    0.015     check[OK]        1  [Correct]               
+6-08                sol[FAIL]  0.516     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-09                sol[FAIL]  0.263     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-10                sol[FAIL]  0.179     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-11                sol[FAIL]  0.280     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-12                sol[FAIL]  0.576     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-13                sol[FAIL]  0.134     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-14                sol[FAIL]  0.239     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-15                sol[FAIL]  0.389     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-16                sol[FAIL]  0.328     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-17                sol[OK]    0.028     check[OK]        1  [Correct]               
+6-18                sol[FAIL]  0.347     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-19                sol[FAIL]  0.200     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-20                sol[FAIL]  0.321     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-21                sol[OK]    0.013     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-23                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-24                sol[FAIL]  0.123     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-25                sol[FAIL]  0.186     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-26                sol[FAIL]  0.294     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-27                sol[OK]    0.027     check[OK]        1  [Correct]               
+6-28                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-29                sol[FAIL]  0.170     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-30                sol[FAIL]  0.173     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-31                sol[FAIL]  0.665     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-32                sol[OK]    0.029     check[OK]        1  [Correct]               
+6-33                sol[FAIL]  0.259     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-34                sol[FAIL]  0.288     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s2                  [10/10 tests]  [Runtime Error]       [0/15 pts]     [expected: correct]               2-04
+
+Subtask summary
+
+Terminated.
+
+n6.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-02                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-03                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-04                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-05                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-06                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-07                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-08                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-09                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-10                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-01                sol[OK]    0.023     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-02                sol[OK]    0.026     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-03                sol[OK]    0.028     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-04                sol[OK]    0.030     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-05                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-02                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-05                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-10                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-11                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-12                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-13                sol[OK]    0.009     check[OK]        1  [Correct]               
+4-14                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-02                sol[OK]    0.008     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-03                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-04                sol[OK]    0.008     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-05                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-06                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-07                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-08                sol[OK]    0.008     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-09                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-10                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-11                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-12                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-13                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-14                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-15                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-02                sol[OK]    0.023     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-03                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-04                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-05                sol[OK]    0.042     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-06                sol[OK]    0.042     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-07                sol[OK]    0.022     check[OK]        1  [Correct]               
+6-08                sol[OK]    0.024     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-09                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-10                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-11                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-12                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-13                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-14                sol[OK]    0.018     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-15                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-16                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-17                sol[OK]    0.354     check[OK]        1  [Correct]               
+6-18                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-19                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-20                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-21                sol[OK]    0.010     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.050     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-23                sol[OK]    0.036     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-24                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-25                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-26                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-27                sol[OK]    0.291     check[OK]        1  [Correct]               
+6-28                sol[OK]    0.025     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-29                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-30                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-31                sol[OK]    0.039     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-32                sol[OK]    0.029     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-33                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-34                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s2                  [10/10 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               2-01
+s3                  [5/5 tests]    [Wrong Answer]        [0/15 pts]     [expected: correct]               3-01
+s4                  [14/14 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               4-01
+s5                  [15/15 tests]  [Wrong Answer]        [0/20 pts]     [expected: correct]               5-01
+
+Subtask summary
+
+Terminated.
+
+n7.cpp
+solution            compile[OK]
+0-01                sol[OK]    0.013     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.013     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.013     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.013     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.013     check[OK]        1  [Correct]               
+1-05                sol[OK]    0.013     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-02                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-03                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-04                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-05                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-06                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-07                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-08                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-09                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+2-10                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-01                sol[OK]    0.027     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-02                sol[OK]    0.029     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-03                sol[OK]    0.032     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-04                sol[OK]    0.034     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-05                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-01                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-02                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-03                sol[OK]    0.013     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-05                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-06                sol[OK]    0.012     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.012     check[OK]        1  [Correct]               
+4-08                sol[OK]    0.012     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-10                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-11                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-12                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-13                sol[OK]    0.013     check[OK]        1  [Correct]               
+4-14                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-01                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-02                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-03                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-04                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-05                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-06                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-07                sol[OK]    0.013     check[OK]        1  [Correct]               
+5-08                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-09                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-10                sol[OK]    0.013     check[OK]        1  [Correct]               
+5-11                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-12                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-13                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-14                sol[OK]    0.012     check[OK]        1  [Correct]               
+5-15                sol[OK]    0.012     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-01                sol[OK]    0.012     check[OK]        1  [Correct]               
+6-02                sol[OK]    0.026     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-03                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-04                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-05                sol[OK]    0.045     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-06                sol[OK]    0.046     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-07                sol[OK]    0.026     check[OK]        1  [Correct]               
+6-08                sol[OK]    0.028     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-09                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-10                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-11                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-12                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-13                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-14                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-15                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-16                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-17                sol[OK]    0.358     check[OK]        1  [Correct]               
+6-18                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-19                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-20                sol[OK]    0.023     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-21                sol[OK]    0.014     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.053     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-23                sol[OK]    0.040     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-24                sol[OK]    0.013     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-25                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-26                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-27                sol[OK]    0.291     check[OK]        1  [Correct]               
+6-28                sol[OK]    0.028     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-29                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-30                sol[OK]    0.018     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-31                sol[OK]    0.042     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-32                sol[OK]    0.033     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-33                sol[OK]    0.024     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-34                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
+s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s2                  [10/10 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               2-01
+s3                  [5/5 tests]    [Wrong Answer]        [0/15 pts]     [expected: correct]               3-01
+s4                  [14/14 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               4-01
+s5                  [15/15 tests]  [Wrong Answer]        [0/20 pts]     [expected: correct]               5-01
+
+Subtask summary
+
+Terminated.
 

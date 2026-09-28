@@ -1,5 +1,89 @@
 {
 	"correct.cpp": {
 		"verdict": "model_solution"
+	},
+	"n1.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "incorrect",
+			"s1": "correct",
+			"s2": "incorrect",
+			"s3": "incorrect",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"full": "incorrect"
+		}
+	},
+	"n2.cpp": {
+		"verdict": "time_limit",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "time_limit",
+			"s4": "time_limit",
+			"s5": "time_limit",
+			"full": "time_limit"
+		}
+	},
+	"n3.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"full": "incorrect"
+		}
+	},
+	"n4.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "runtime_error",
+			"s3": "correct",
+			"s4": "runtime_error",
+			"s5": "runtime_error",
+			"full": "runtime_error"
+		}
+	},
+	"n5.cpp": {
+		"verdict": "time_limit",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "runtime_error",
+			"s3": "time_limit",
+			"s4": "correct",
+			"s5": "correct",
+			"full": "time_limit"
+		}
+	},
+	"n6.cpp": {
+		"verdict": "time_limit",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "correct",
+			"s5": "correct",
+			"full": "time_limit"
+		}
+	},
+	"n7.cpp": {
+		"verdict": "time_limit",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "correct",
+			"s5": "correct",
+			"full": "time_limit"
+		}
 	}
 }
