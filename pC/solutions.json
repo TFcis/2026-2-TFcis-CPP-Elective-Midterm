@@ -7,7 +7,7 @@
 		"except":{
 			"samples": "incorrect",
 			"s1": "correct",
-			"s2": "incorrect",
+			"s2": "correct",
 			"s3": "incorrect",
 			"s4": "incorrect",
 			"s5": "incorrect",
@@ -27,15 +27,15 @@
 		}
 	},
 	"n3.cpp": {
-		"verdict": "incorrect",
+		"verdict": "correct",
 		"except":{
 			"samples": "correct",
 			"s1": "correct",
 			"s2": "correct",
 			"s3": "correct",
-			"s4": "incorrect",
-			"s5": "incorrect",
-			"full": "incorrect"
+			"s4": "correct",
+			"s5": "correct",
+			"full": "correct"
 		}
 	},
 	"n4.cpp": {
@@ -43,7 +43,7 @@
 		"except":{
 			"samples": "correct",
 			"s1": "correct",
-			"s2": "runtime_error",
+			"s2": "correct",
 			"s3": "correct",
 			"s4": "runtime_error",
 			"s5": "runtime_error",

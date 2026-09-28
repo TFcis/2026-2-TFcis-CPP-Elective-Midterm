@@ -10,7 +10,7 @@ signed main(){
     for (int i=2; i<1e6; i++){
         bool f = 1;
         for (int j : arr){
-            if (j % i == 0){
+            if (i % j == 0){
                 f = 0;
                 break;
             }

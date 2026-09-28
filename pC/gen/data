@@ -75,6 +75,12 @@ gen 13 dxfiugbnjer
 gen 5 dsfovbuhn
 
 @subtask full
+@include samples
+@include s1
+@include s2
+@include s3
+@include s4
+@include s5
 gen 7 fugkjbhn
 gen 6 dxocubh
 gen 17 sdxgfhytyt
