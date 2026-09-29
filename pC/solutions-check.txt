@@ -853,124 +853,63 @@ Subtask summary
 Finished.
 
 n7.cpp
-solution            compile[OK]
-0-01                sol[OK]    0.013     check[OK]        1  [Correct]               
-1-01                sol[OK]    0.014     check[OK]        1  [Correct]               
-1-02                sol[OK]    0.014     check[OK]        1  [Correct]               
-1-03                sol[OK]    0.014     check[OK]        1  [Correct]               
-1-04                sol[OK]    0.014     check[OK]        1  [Correct]               
-1-05                sol[OK]    0.014     check[OK]        1  [Correct]               
-2-01                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-02                sol[OK]    0.014     check[OK]        1  [Correct]               
-2-03                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-04                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-05                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-06                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-07                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-08                sol[OK]    0.014     check[OK]        1  [Correct]               
-2-09                sol[OK]    0.014     check[OK]        1  [Correct]               
-2-10                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-11                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-12                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-13                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-2-14                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-3-01                sol[OK]    0.052     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-3-02                sol[OK]    0.060     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-3-03                sol[OK]    0.066     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-3-04                sol[FAIL]  1.144     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
-3-05                sol[FAIL]  1.128     check[SKIP]      0  [Time Limit Exceeded]   solution finished after time limit '1.0', with exit code '0'
-3-06                sol[OK]    0.068     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-3-07                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-01                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-02                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-03                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-04                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-05                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-06                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-07                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-08                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-09                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-10                sol[OK]    0.015     check[OK]        1  [Correct]               
-4-11                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-12                sol[OK]    0.015     check[OK]        1  [Correct]               
-4-13                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-14                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-15                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-16                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-4-17                sol[OK]    0.014     check[OK]        1  [Correct]               
-4-18                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-01                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-02                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-03                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-04                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-05                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-06                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-07                sol[OK]    0.014     check[OK]        1  [Correct]               
-5-08                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-09                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-10                sol[OK]    0.014     check[OK]        1  [Correct]               
-5-11                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-12                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-13                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-5-14                sol[OK]    0.867     check[OK]        1  [Correct]               
-5-15                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-5-16                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-5-17                sol[OK]    0.257     check[OK]        1  [Correct]               
-5-18                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-5-19                sol[OK]    0.014     check[OK]        1  [Correct]               
-5-20                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-01                sol[OK]    0.014     check[OK]        1  [Correct]               
-6-02                sol[OK]    0.050     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-03                sol[OK]    0.014     check[OK]        1  [Correct]               
-6-04                sol[OK]    0.014     check[OK]        1  [Correct]               
-6-05                sol[OK]    0.015     check[OK]        1  [Correct]               
-6-06                sol[OK]    0.014     check[OK]        1  [Correct]               
-6-07                sol[OK]    0.014     check[OK]        1  [Correct]               
-6-08                sol[OK]    0.014     check[OK]        1  [Correct]               
-6-09                sol[OK]    0.024     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-10                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-11                sol[OK]    0.104     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-12                sol[OK]    0.105     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-13                sol[OK]    0.052     check[OK]        1  [Correct]               
-6-14                sol[OK]    0.052     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-15                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-16                sol[OK]    0.022     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-17                sol[OK]    0.035     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-18                sol[OK]    0.018     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-19                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-20                sol[OK]    0.038     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-21                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-22                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-23                sol[OK]    0.923     check[OK]        1  [Correct]               
-6-24                sol[OK]    0.034     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-25                sol[OK]    0.038     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-26                sol[OK]    0.046     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-27                sol[OK]    0.018     check[OK]        1  [Correct]               
-6-28                sol[OK]    0.120     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-29                sol[OK]    0.084     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-30                sol[OK]    0.014     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-31                sol[OK]    0.021     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-32                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-33                sol[OK]    0.771     check[OK]        1  [Correct]               
-6-34                sol[OK]    0.050     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-35                sol[OK]    0.015     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-36                sol[OK]    0.031     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-37                sol[OK]    0.099     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-38                sol[OK]    0.064     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-39                sol[OK]    0.047     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-40                sol[OK]    0.036     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
-6-41                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-6-42                sol[FAIL]  3.003     check[SKIP]      0  [Time Limit Exceeded]   solution terminated after hard time limit '3.0'
-samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
-s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
-s2                  [14/14 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               2-01
-s3                  [7/7 tests]    [Wrong Answer]        [0/15 pts]     [expected: correct]               3-01
-s4                  [18/18 tests]  [Wrong Answer]        [0/15 pts]     [expected: correct]               4-01
-s5                  [20/20 tests]  [Wrong Answer]        [0/20 pts]     [expected: correct]               5-01
-full                [107/107 tests]    [Wrong Answer]        [0/20 pts]     [expected: time_limit]            2-01
-
-Subtask summary
-15/100 pts
-
-Finished.
-
+solution            compile[FAIL]
+exit-code: 1
+stdout:
+stderr:
+ITEM.cpp:1:1: error: stray ‘##’ in program
+    1 | ##include <bits/stdc++.h>
+      | ^~
+ITEM.cpp:1:3: error: ‘include’ does not name a type
+    1 | ##include <bits/stdc++.h>
+      |   ^~~~~~~
+ITEM.cpp:10:1: error: ‘mt19937_64’ does not name a type
+   10 | mt19937_64 rng(random_device{}());
+      | ^~~~~~~~~~
+ITEM.cpp:10:32: error: expected unqualified-id before ‘)’ token
+   10 | mt19937_64 rng(random_device{}());
+      |                                ^
+ITEM.cpp: In function ‘void solve()’:
+ITEM.cpp:22:9: error: ‘cin’ was not declared in this scope
+   22 |         cin >> n;
+      |         ^~~
+ITEM.cpp:23:9: error: ‘vector’ was not declared in this scope
+   23 |         vector <int> arr(n);
+      |         ^~~~~~
+ITEM.cpp:3:12: error: expected primary-expression before ‘long’
+    3 | #define ll long long
+      |            ^~~~
+ITEM.cpp:4:13: note: in expansion of macro ‘ll’
+    4 | #define int ll
+      |             ^~
+ITEM.cpp:23:17: note: in expansion of macro ‘int’
+   23 |         vector <int> arr(n);
+      |                 ^~~
+ITEM.cpp:24:17: error: expected primary-expression before ‘bool’
+   24 |         vector <bool> p(M);
+      |                 ^~~~
+ITEM.cpp:27:25: error: ‘p’ was not declared in this scope
+   27 |                         p[i] = 1;
+      |                         ^
+ITEM.cpp:30:24: error: ‘arr’ was not declared in this scope
+   30 |                 cin >> arr[i];
+      |                        ^~~
+ITEM.cpp:35:6: error: ‘p’ was not declared in this scope
+   35 | if (!p[I]){
+      |      ^
+ITEM.cpp:36:8: error: ‘arr’ was not declared in this scope
+   36 | if (I==arr[j]){
+      |        ^~~
+ITEM.cpp:43:8: error: ‘cout’ was not declared in this scope
+   43 | if (r){cout << I << endl;
+      |        ^~~~
+ITEM.cpp:43:21: error: ‘endl’ was not declared in this scope
+   43 | if (r){cout << I << endl;
+      |                     ^~~~
+ITEM.cpp: In function ‘int main()’:
+ITEM.cpp:49:9: error: ‘ios’ has not been declared
+   49 |         ios:: sync_with_stdio(0), cin.tie(0);
+      |         ^~~
+ITEM.cpp:49:35: error: ‘cin’ was not declared in this scope
+   49 |         ios:: sync_with_stdio(0), cin.tie(0);
+      |                                   ^~~
