@@ -1,42 +1,54 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
-
+#include <bits/stdc++.h>
 using namespace std;
+#define ll long long
+#define int ll
+#define pii pair <int, int>
+#define fir first
+#define sec second
+#pragma GCC optimize("Ofast")
+#pragma GCC optimize("unroll-loops")
+mt19937_64 rng(random_device{}());
 
-// 答案 k 一定會落在 10^6 以內
-const int MAXK = 1000000;
-bool is_covered[MAXK + 5];
+bool pr(int x){
+	for (int i=2; i*i<=x; i++){
+		if (x % i == 0)
+			return 0;
+	}
+	return 1;
+}
+const int M = 1e5;
+void solve(){
+	int n;
+	cin >> n;
+	vector <int> arr(n);
+	vector <bool> p(M);
+	for (int i=2; i<M; i++){
+		if (!pr(i))
+			p[i] = 1;
+	}
+	for (int i=0; i<n; i++){
+		int a;
+		cin >> a;
+		p[a] = 1;
+	}
+	int ans = 2;
+	while (p[ans]){
+		ans++;
+	}
+	cout << ans << '\n';
+}
 
-int main() {
-    // 優化標準輸入輸出流
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
-
-    int n;
-    if (!(cin >> n)) return 0;
-
-    for (int i = 0; i < n; i++) {
-        long long a;
-        cin >> a;
-
-        // 窮舉所有小於 MAXK 的 k，檢查 k 是否為 a 的因數
-        // 為了讓全測資 (N = 65535) TLE，這裡對每一個 A_i 都做 O(MAXK) 的檢查
-        int limit = min((long long)MAXK, a);
-        for (int k = 2; k <= limit; k++) {
-            if (a % k == 0) {
-                is_covered[k] = true;
-            }
-        }
-    }
-
-    // 找出最小且未被任何 A_i 整除的正整數 k (k >= 2)
-    for (int k = 2; k <= MAXK; k++) {
-        if (!is_covered[k]) {
-            cout << k << "\n";
-            break;
-        }
-    }
-
-    return 0;
+signed main(){
+	ios:: sync_with_stdio(0), cin.tie(0);
+	
+	int t = 1;
+	// cin >> t;
+	while (t--){
+		solve();
+	}
+	
+	
+	
+	
+	return 0;
 }
