@@ -721,120 +721,120 @@ Finished.
 n6.cpp
 solution            compile[OK]
 0-01                sol[OK]    0.030     check[OK]        1  [Correct]               
-1-01                sol[OK]    0.030     check[OK]        1  [Correct]               
+1-01                sol[OK]    0.031     check[OK]        1  [Correct]               
 1-02                sol[OK]    0.030     check[OK]        1  [Correct]               
 1-03                sol[OK]    0.030     check[OK]        1  [Correct]               
 1-04                sol[OK]    0.030     check[OK]        1  [Correct]               
 1-05                sol[OK]    0.030     check[OK]        1  [Correct]               
-2-01                sol[OK]    0.031     check[OK]        1  [Correct]               
-2-02                sol[OK]    0.031     check[OK]        1  [Correct]               
-2-03                sol[OK]    0.031     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.030     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.030     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.030     check[OK]        1  [Correct]               
 2-04                sol[OK]    0.030     check[OK]        1  [Correct]               
-2-05                sol[FAIL]  0.143     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-05                sol[OK]    0.030     check[OK]        1  [Correct]               
 2-06                sol[OK]    0.030     check[OK]        1  [Correct]               
 2-07                sol[OK]    0.030     check[OK]        1  [Correct]               
 2-08                sol[OK]    0.030     check[OK]        1  [Correct]               
-2-09                sol[OK]    0.030     check[OK]        1  [Correct]               
-2-10                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-2-11                sol[OK]    0.031     check[OK]        1  [Correct]               
-2-12                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+2-09                sol[OK]    0.031     check[OK]        1  [Correct]               
+2-10                sol[OK]    0.030     check[OK]        1  [Correct]               
+2-11                sol[OK]    0.030     check[OK]        1  [Correct]               
+2-12                sol[OK]    0.030     check[OK]        1  [Correct]               
 2-13                sol[OK]    0.030     check[OK]        1  [Correct]               
 2-14                sol[OK]    0.030     check[OK]        1  [Correct]               
 3-01                sol[OK]    0.034     check[OK]        1  [Correct]               
 3-02                sol[OK]    0.033     check[OK]        1  [Correct]               
 3-03                sol[OK]    0.032     check[OK]        1  [Correct]               
 3-04                sol[OK]    0.034     check[OK]        1  [Correct]               
-3-05                sol[OK]    0.035     check[OK]        1  [Correct]               
+3-05                sol[OK]    0.034     check[OK]        1  [Correct]               
 3-06                sol[OK]    0.033     check[OK]        1  [Correct]               
 3-07                sol[OK]    0.031     check[OK]        1  [Correct]               
-4-01                sol[FAIL]  0.143     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-4-02                sol[FAIL]  0.152     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-01                sol[OK]    0.030     check[OK]        1  [Correct]               
+4-02                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-03                sol[OK]    0.030     check[OK]        1  [Correct]               
-4-04                sol[OK]    0.031     check[OK]        1  [Correct]               
-4-05                sol[FAIL]  0.146     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-4-06                sol[OK]    0.030     check[OK]        1  [Correct]               
-4-07                sol[OK]    0.031     check[OK]        1  [Correct]               
+4-04                sol[OK]    0.030     check[OK]        1  [Correct]               
+4-05                sol[OK]    0.030     check[OK]        1  [Correct]               
+4-06                sol[OK]    0.031     check[OK]        1  [Correct]               
+4-07                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-08                sol[OK]    0.030     check[OK]        1  [Correct]               
-4-09                sol[OK]    0.031     check[OK]        1  [Correct]               
+4-09                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-10                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-11                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-12                sol[OK]    0.030     check[OK]        1  [Correct]               
-4-13                sol[OK]    0.031     check[OK]        1  [Correct]               
-4-14                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-13                sol[OK]    0.030     check[OK]        1  [Correct]               
+4-14                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-15                sol[OK]    0.030     check[OK]        1  [Correct]               
-4-16                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-16                sol[OK]    0.030     check[OK]        1  [Correct]               
 4-17                sol[OK]    0.030     check[OK]        1  [Correct]               
-4-18                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-5-01                sol[FAIL]  0.151     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-5-02                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+4-18                sol[OK]    0.030     check[OK]        1  [Correct]               
+5-01                sol[OK]    0.030     check[OK]        1  [Correct]               
+5-02                sol[OK]    0.031     check[OK]        1  [Correct]               
 5-03                sol[OK]    0.030     check[OK]        1  [Correct]               
-5-04                sol[FAIL]  0.147     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-5-05                sol[OK]    0.030     check[OK]        1  [Correct]               
-5-06                sol[OK]    0.030     check[OK]        1  [Correct]               
+5-04                sol[OK]    0.030     check[OK]        1  [Correct]               
+5-05                sol[OK]    0.031     check[OK]        1  [Correct]               
+5-06                sol[OK]    0.031     check[OK]        1  [Correct]               
 5-07                sol[OK]    0.030     check[OK]        1  [Correct]               
-5-08                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-08                sol[OK]    0.030     check[OK]        1  [Correct]               
 5-09                sol[OK]    0.031     check[OK]        1  [Correct]               
 5-10                sol[OK]    0.030     check[OK]        1  [Correct]               
-5-11                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-5-12                sol[FAIL]  0.143     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-5-13                sol[FAIL]  0.156     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
-5-14                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
+5-11                sol[OK]    0.030     check[OK]        1  [Correct]               
+5-12                sol[FAIL]  0.152     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+5-13                sol[FAIL]  0.154     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
+5-14                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
 5-15                sol[FAIL]  0.147     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
-5-16                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
+5-16                sol[FAIL]  0.152     check[SKIP]      0  [Runtime Error]         solution finished with exit code 134
 5-17                sol[OK]    0.031     check[OK]        1  [Correct]               
 5-18                sol[OK]    0.030     check[OK]        1  [Correct]               
 5-19                sol[OK]    0.030     check[OK]        1  [Correct]               
-5-20                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-01                sol[OK]    0.030     check[OK]        1  [Correct]               
-6-02                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-03                sol[OK]    0.030     check[OK]        1  [Correct]               
-6-04                sol[OK]    0.030     check[OK]        1  [Correct]               
+5-20                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-01                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-02                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-03                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-04                sol[OK]    0.032     check[OK]        1  [Correct]               
 6-05                sol[OK]    0.030     check[OK]        1  [Correct]               
-6-06                sol[OK]    0.030     check[OK]        1  [Correct]               
-6-07                sol[OK]    0.030     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.032     check[OK]        1  [Correct]               
+6-07                sol[OK]    0.031     check[OK]        1  [Correct]               
 6-08                sol[OK]    0.030     check[OK]        1  [Correct]               
-6-09                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-10                sol[FAIL]  0.142     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-09                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-10                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
 6-11                sol[OK]    0.034     check[OK]        1  [Correct]               
 6-12                sol[OK]    0.034     check[OK]        1  [Correct]               
 6-13                sol[OK]    0.031     check[OK]        1  [Correct]               
-6-14                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-15                sol[FAIL]  0.144     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-16                sol[FAIL]  0.143     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-14                sol[FAIL]  0.149     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-15                sol[OK]    0.032     check[OK]        1  [Correct]               
+6-16                sol[FAIL]  0.151     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
 6-17                sol[FAIL]  0.147     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-18                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-19                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-20                sol[FAIL]  0.151     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-21                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-22                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-23                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-24                sol[FAIL]  0.151     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-25                sol[FAIL]  0.143     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-26                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-27                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-18                sol[OK]    0.035     check[OK]        1  [Correct]               
+6-19                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-20                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-21                sol[OK]    0.033     check[OK]        1  [Correct]               
+6-22                sol[OK]    0.033     check[OK]        1  [Correct]               
+6-23                sol[OK]    0.033     check[OK]        1  [Correct]               
+6-24                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-25                sol[FAIL]  0.153     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-26                sol[FAIL]  0.151     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-27                sol[OK]    0.030     check[OK]        1  [Correct]               
 6-28                sol[OK]    0.035     check[OK]        1  [Correct]               
 6-29                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-30                sol[FAIL]  0.146     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-31                sol[FAIL]  0.143     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-32                sol[FAIL]  0.152     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-33                sol[OK]    0.033     check[OK]        1  [Correct]               
+6-30                sol[OK]    0.031     check[OK]        1  [Correct]               
+6-31                sol[FAIL]  0.145     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-32                sol[OK]    0.032     check[OK]        1  [Correct]               
+6-33                sol[OK]    0.034     check[OK]        1  [Correct]               
 6-34                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-35                sol[FAIL]  0.141     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-36                sol[FAIL]  0.146     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-37                sol[FAIL]  0.149     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-35                sol[OK]    0.032     check[OK]        1  [Correct]               
+6-36                sol[FAIL]  0.149     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-37                sol[FAIL]  0.150     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
 6-38                sol[OK]    0.034     check[OK]        1  [Correct]               
-6-39                sol[FAIL]  0.146     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
-6-40                sol[FAIL]  0.156     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-39                sol[FAIL]  0.148     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
+6-40                sol[FAIL]  0.142     check[SKIP]      0  [Runtime Error]         solution finished with exit code 139
 samples             [1/1 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
 s1                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
-s2                  [14/14 tests]  [Runtime Error]       [0/15 pts]     [expected: correct]               2-05
+s2                  [14/14 tests]  [Correct]             [15/15 pts]    [match with expected]             2-01
 s3                  [7/7 tests]    [Correct]             [15/15 pts]    [match with expected]             3-01
-s4                  [18/18 tests]  [Runtime Error]       [0/15 pts]     [expected: correct]               4-01
-s5                  [20/20 tests]  [Runtime Error]       [0/20 pts]     [expected: correct]               5-01
-full                [105/105 tests]    [Runtime Error]       [0/20 pts]     [expected: time_limit]            2-05
+s4                  [18/18 tests]  [Correct]             [15/15 pts]    [match with expected]             4-01
+s5                  [20/20 tests]  [Runtime Error]       [0/20 pts]     [expected: correct]               5-12
+full                [105/105 tests]    [Runtime Error]       [0/20 pts]     [expected: time_limit]            5-12
 
 Subtask summary
-30/100 pts
+60/100 pts
 
 Finished.
 
