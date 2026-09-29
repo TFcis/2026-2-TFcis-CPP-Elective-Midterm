@@ -20,7 +20,6 @@ const int M = 1e5;
 void solve(){
 	int n;
 	cin >> n;
-	vector <int> arr(n);
 	vector <bool> p(M);
 	for (int i=2; i<M; i++){
 		if (!pr(i))
@@ -29,6 +28,8 @@ void solve(){
 	for (int i=0; i<n; i++){
 		int a;
 		cin >> a;
+		if (a >= 1e6)
+			continue;
 		p[a] = 1;
 	}
 	int ans = 2;
