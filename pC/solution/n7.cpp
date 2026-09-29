@@ -1,61 +1,61 @@
-#include <iostream>
-#include <vector>
-#include <algorithm>
-
+##include <bits/stdc++.h>
 using namespace std;
+#define ll long long
+#define int ll
+#define pii pair <int, int>
+#define fir first
+#define sec second
+#pragma GCC optimize("Ofast")
+#pragma GCC optimize("unroll-loops")
+mt19937_64 rng(random_device{}());
 
-const int MAXK = 1000000;
-bool is_prime[MAXK + 5];
-
-// 埃氏篩法建立質數表
-vector<int> build_primes(int limit) {
-    fill(is_prime + 2, is_prime + limit + 1, true);
-    vector<int> primes;
-    for (int p = 2; p <= limit; p++) {
-        if (is_prime[p]) {
-            primes.push_back(p);
-            for (int i = p * 2; i <= limit; i += p) {
-                is_prime[i] = false;
-            }
-        }
-    }
-    return primes;
+bool pr(int x){
+	for (int i=2; i*i<=x; i++){
+		if (x % i == 0)
+			return 0;
+	}
+	return 1;
+}
+const int M = 1e6;
+void solve(){
+	int n;
+	cin >> n;
+	vector <int> arr(n);
+	vector <bool> p(M);
+	for (int i=2; i<M; i++){
+		if (!pr(i))
+			p[i] = 1;
+	}
+	for (int i=0; i<n; i++){
+		cin >> arr[i];
+	}
+	for (int I=2; I<M; I++){
+bool r =1;
+   for (int j=0; j<n; j++){
+if (!p[I]){
+if (I==arr[j]){
+r=0;
+break;
 }
 
-int main() {
-    // 優化 I/O 速度
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
+}
+}
+if (r){cout << I << endl;
+return;}
+}
+}
 
-    int n;
-    if (!(cin >> n)) return 0;
-
-    vector<long long> A(n);
-    for (int i = 0; i < n; i++) {
-        cin >> A[i];
-    }
-
-    // 1. 建立質數表 (上限預設 10^6)
-    vector<int> primes = build_primes(MAXK);
-
-    // 2. 依照質數大小，對每個質數做 O(N) 線性掃描
-    for (int p : primes) {
-        bool is_multiple = false;
-        
-        // 故意每次都完整掃描長度為 N 的陣列 A
-        for (int i = 0; i < n; i++) {
-            if (A[i] % p == 0) {
-                is_multiple = true;
-                break; // 即使找到了，總複雜度在 Full Subtask 最壞情況下依然是 O(π(M) * N)
-            }
-        }
-
-        // 若沒有任何 A[i] 是 p 的倍數，則 p 即為最小符合條件的答案
-        if (!is_multiple) {
-            cout << p << "\n";
-            return 0;
-        }
-    }
-
-    return 0;
+signed main(){
+	ios:: sync_with_stdio(0), cin.tie(0);
+	
+	int t = 1;
+	// cin >> t;
+	while (t--){
+		solve();
+	}
+	
+	
+	
+	
+	return 0;
 }
