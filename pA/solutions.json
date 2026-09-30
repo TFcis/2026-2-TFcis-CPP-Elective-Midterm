@@ -1,5 +1,17 @@
 {
 	"correct.cpp": {
 		"verdict": "model_solution"
+	},
+	"n1.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "incorrect",
+			"s1": "correct",
+			"s2": "incorrect",
+			"s3": "incorrect",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"full": "incorrect"
+		}
 	}
 }
