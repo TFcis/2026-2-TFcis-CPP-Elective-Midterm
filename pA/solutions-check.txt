@@ -76,3 +76,80 @@ Subtask summary
 
 Finished.
 
+n1.cpp
+solution            compile[WARN]
+0-01                sol[OK]    0.029     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+1-01                sol[OK]    0.026     check[OK]        1  [Correct]               
+1-02                sol[OK]    0.026     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.024     check[OK]        1  [Correct]               
+2-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+2-02                sol[OK]    0.036     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.025     check[OK]        1  [Correct]               
+2-04                sol[OK]    0.024     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-02                sol[OK]    0.025     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-03                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-04                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+3-05                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-02                sol[OK]    0.017     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-03                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-04                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+4-05                sol[OK]    0.019     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-02                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-03                sol[OK]    0.023     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-04                sol[OK]    0.020     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-05                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+5-06                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-02                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-03                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-04                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-05                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+6-06                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-01                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-02                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-03                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-04                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-05                sol[OK]    0.008     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-06                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+7-07                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-01                sol[OK]    0.027     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-02                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-03                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-04                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-05                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-06                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-07                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-08                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-09                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-10                sol[OK]    0.027     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-11                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-12                sol[OK]    0.011     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-13                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-14                sol[OK]    0.016     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-15                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-16                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-17                sol[OK]    0.029     check[OK]        1  [Correct]               
+8-18                sol[OK]    0.009     check[OK]        1  [Correct]               
+8-19                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-20                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-21                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-22                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-23                sol[OK]    0.010     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+8-24                sol[OK]    0.009     check[OK]        0  [Wrong Answer]          The output differs from the correct answer.
+samples             [1/1 tests]    [Wrong Answer]        [0/0 pts]      [match with expected]             0-01
+s1                  [3/3 tests]    [Correct]             [10/10 pts]    [expected: incorrect]             1-01
+s2                  [4/4 tests]    [Correct]             [10/10 pts]    [expected: incorrect]             2-01
+s3                  [5/5 tests]    [Wrong Answer]        [0/10 pts]     [match with expected]             3-01
+s4                  [5/5 tests]    [Wrong Answer]        [0/10 pts]     [match with expected]             4-01
+s5                  [6/6 tests]    [Wrong Answer]        [0/15 pts]     [match with expected]             5-01
+s6                  [6/6 tests]    [Wrong Answer]        [0/15 pts]     [match with expected]             6-01
+s7                  [7/7 tests]    [Wrong Answer]        [0/15 pts]     [match with expected]             7-01
+full                [24/24 tests]  [Wrong Answer]        [0/15 pts]     [match with expected]             8-01
+
+Subtask summary
+20/100 pts
+
+Finished.
