@@ -29,20 +29,19 @@ void solve(){
 	for (int i=0; i<n; i++){
 		cin >> arr[i];
 	}
-	for (int I=2; I<M; I++){
-bool r =1;
-   for (int j=0; j<n; j++){
-if (!p[I]){
-if (I==arr[j]){
-r=0;
-break;
-}
-
-}
-}
-if (r){cout << I << endl;
-return;}
-}
+	for (int i=2; i<M; i++){
+		bool f = 1;
+		for (int j : arr){
+			if (i % j == 0){
+				f = 0;
+				break;
+			}
+		}
+		if (f){
+			cout << i << '\n';
+			return;
+		}
+	}
 }
 
 signed main(){
