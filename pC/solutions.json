@@ -80,9 +80,9 @@
 			"samples": "correct",
 			"s1": "correct",
 			"s2": "correct",
-			"s3": "correct",
+			"s3": "time_limit",
 			"s4": "correct",
-			"s5": "correct",
+			"s5": "time_limit",
 			"full": "time_limit"
 		}
 	}
