@@ -16,8 +16,8 @@ int main(int argc, char* argv[]) {
         n = 1, m = 1;
         a.resize(n), b.resize(m);
         // 50% 機率測極大值 (1e9)，50% 隨機
-        a[0] = (rnd.next(0, 1) ? 1000000000LL : rnd.next(1LL, 1000LL));
-        b[0] = (rnd.next(0, 1) ? 1000000000LL : rnd.next(1LL, 1000LL));
+        a[0] = (rnd.next(0, 1) ? rnd.next(999999990, 1000000000) : rnd.next(1LL, 1000LL));
+        b[0] = (rnd.next(0, 1) ? rnd.next(999999990, 1000000000) : rnd.next(1LL, 1000LL));
     }
     else if (mode == 2){
         // Subtask 2: n=1, m 為大範圍，強行誘發 Overflow (int32 爆掉)
@@ -26,7 +26,7 @@ int main(int argc, char* argv[]) {
         
         // 給予極端數值差距：例如 A 很高 (1e9)，B 全為 1
         // 總空隙與總面積會接近 3000 * 1e9 = 3e12，必爆 32-bit int
-        a[0] = 1000000000LL;
+        a[0] = rnd.next(999999990, 1000000000)
         for (int i = 0; i < m; i++)
             b[i] = rnd.next(1, 10);
     }
