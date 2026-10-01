@@ -26,7 +26,7 @@ int main(int argc, char* argv[]) {
         
         // 給予極端數值差距：例如 A 很高 (1e9)，B 全為 1
         // 總空隙與總面積會接近 3000 * 1e9 = 3e12，必爆 32-bit int
-        a[0] = rnd.next(999999990, 1000000000)
+        a[0] = rnd.next(999999990, 1000000000);
         for (int i = 0; i < m; i++)
             b[i] = rnd.next(1, 10);
     }
