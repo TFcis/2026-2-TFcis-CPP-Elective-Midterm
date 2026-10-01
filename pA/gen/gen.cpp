@@ -11,21 +11,25 @@ int main(int argc, char* argv[]) {
 	const int MAXN = 1000000000, NMAX = 3000;
 	vector <int> a, b;
 	if (mode == 1){
-		n = 1, m = 1;
-		a.resize(n), b.resize(m);
-		for (int i=0; i<n; i++)
-			a[i] = rnd.next(1, MAXN);
-		for (int i=0; i<m; i++)
-			b[i] = rnd.next(1, MAXN);
-	}
-	else if (mode == 2){
-		n = 1, m = rnd.next(1, NMAX);
-		a.resize(n), b.resize(m);
-		for (int i=0; i<n; i++)
-			a[i] = rnd.next(1, MAXN);
-		for (int i=0; i<m; i++)
-			b[i] = rnd.next(1, MAXN);
-	}
+        // Subtask 1: 極小邊界 (n=1, m=1)
+        // 必須同時包含極小高度與極大高度 (1e9)，測試 basic boundary 與 extreme values
+        n = 1, m = 1;
+        a.resize(n), b.resize(m);
+        // 50% 機率測極大值 (1e9)，50% 隨機
+        a[0] = (rnd.next(0, 1) ? 1000000000LL : rnd.next(1LL, 1000LL));
+        b[0] = (rnd.next(0, 1) ? 1000000000LL : rnd.next(1LL, 1000LL));
+    }
+    else if (mode == 2){
+        // Subtask 2: n=1, m 為大範圍，強行誘發 Overflow (int32 爆掉)
+        n = 1, m = rnd.next(NMAX / 2, NMAX); // 儘量讓長度拉滿
+        a.resize(n), b.resize(m);
+        
+        // 給予極端數值差距：例如 A 很高 (1e9)，B 全為 1
+        // 總空隙與總面積會接近 3000 * 1e9 = 3e12，必爆 32-bit int
+        a[0] = 1000000000LL;
+        for (int i = 0; i < m; i++)
+            b[i] = rnd.next(1, 10);
+    }
 	else if (mode == 3){
 		n = rnd.next(1, NMAX), m = rnd.next(1, NMAX);
 		a.resize(n), b.resize(m);
