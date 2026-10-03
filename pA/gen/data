@@ -5,11 +5,17 @@ manual 0-01.in
 
 @subtask s1
 gen 1 af
+gen 1 gsxfiubch
+gen 1 dxfkbjn
+gen 1 xfbjn
 gen 1 sdgn
 gen 1 gsnhjd
 
 @subtask s2
 gen 2 sdigjk
+gen 2 bcvjbnd
+gen 2 subn
+gen 2 bgnklgmdif
 gen 2 spijdef
 gen 2 srf
 gen 2 esfok
@@ -17,6 +23,7 @@ gen 2 esfok
 @subtask s3
 gen 3 sndvgljs
 gen 3 soidvgh
+gen 3 xcbijsgdf
 gen 3 spaedfoij
 gen 3 sdpig
 gen 3 qdfijbg
@@ -54,6 +61,14 @@ gen 7 xcjvg
 gen 7 adszlkxjh
 
 @subtask full
+@include samples
+@include s1
+@include s2
+@include s3
+@include s4
+@include s5
+@include s6
+@include s7
 gen 8 zxhjfg
 gen 8 uhjnlgvbkdhn
 gen 8 cxhb

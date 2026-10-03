@@ -1,5 +1,95 @@
 {
 	"correct.cpp": {
 		"verdict": "model_solution"
+	},
+	"n1.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "incorrect",
+			"s1": "correct",
+			"s2": "correct",
+			"full": "incorrect"
+		}
+	},
+	"n2.cpp": {
+		"verdict": "incorrect",
+		"except":{
+			"samples": "incorrect",
+			"s1": "correct",
+			"s2": "incorrect",
+			"s3": "correct",
+			"s6": "correct",
+			"full": "incorrect"
+		}
+	},
+	"n3.cpp": {
+		"verdict": "time_limit",
+		"except":{
+			"samples": "correct",
+			"s1": "correct",
+			"s2": "correct",
+			"s3": "correct",
+			"s4": "correct",
+			"s5": "correct",
+			"s6": "correct",
+			"s7": "correct",
+			"full": "time_limit"
+		}
+	},
+	"n4.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"samples": "incorrect",
+			"s1": "incorrect",
+			"s2": "incorrect",
+			"s3": "incorrect",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"s6": "incorrect",
+			"s7": "incorrect",
+			"full": "incorrect"
+		}
+	},
+	"n5.cpp": {
+    	"verdict": "incorrect",
+		"except": {
+			"samples": "correct",
+			"s1": "incorrect",
+			"s2": "incorrect",
+			"s3": "incorrect",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"s6": "incorrect",
+			"s7": "incorrect",
+			"full": "incorrect"
+		}
+	},
+	"n6.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"samples": "correct",
+			"s1": "incorrect",
+			"s2": "incorrect",
+			"s3": "correct",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"s6": "incorrect",
+			"s7": "incorrect",
+			"full": "incorrect"
+		}
+	},
+	"n7.cpp": {
+		"verdict": "incorrect",
+		"except": {
+			"samples": "correct",
+			"s1": "incorrect",
+			"s2": "incorrect",
+			"s3": "correct",
+			"s4": "incorrect",
+			"s5": "incorrect",
+			"s6": "incorrect",
+			"s7": "incorrect",
+			"full": "incorrect"
+		}
 	}
 }
