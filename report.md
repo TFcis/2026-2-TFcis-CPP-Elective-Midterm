@@ -16,11 +16,11 @@
 | memory_limit |  512 | 512 | 512 | 512 |
 | time_limit |  1.0 | 1.0 | 1.0 | 1.0 |
 | has_checker |  False | False | False | False |
-| gen | [:white_check_mark:](pA/gen) | [:white_check_mark:](pB/gen) | [:white_check_mark:](pC/gen) | [:x:](pD/gen)<br>[gen.cpp](pD/gen/gen.cpp)<br>[data](pD/gen/data) |
+| gen | [:white_check_mark:](pA/gen) | [:white_check_mark:](pB/gen) | [:white_check_mark:](pC/gen) | [:x:](pD/gen)<br>[data](pD/gen/data) |
 | solution | [:white_check_mark:](pA/solution) | [:white_check_mark:](pB/solution) | [:white_check_mark:](pC/solution) | [:white_check_mark:](pD/solution) |
 | validator | [:white_check_mark:](pA/validator) | [:white_check_mark:](pB/validator) | [:white_check_mark:](pC/validator) | [:x:](pD/validator)<br>[validator.cpp](pD/validator/validator.cpp) |
 | subtasks.json<br>global_validators / subtask_sensitive_validators |  [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
-| tests | [:white_check_mark:](pA/tests) | [:white_check_mark:](pB/tests) | [:white_check_mark:](pC/tests) | [:x:](pD/tests)<br>[Auto build disabled](pD/gen/DISABLE_AUTO_BUILD) |
+| tests | [:white_check_mark:](pA/tests) | [:white_check_mark:](pB/tests) | [:white_check_mark:](pC/tests) | [:x:](pD/tests) |
 | statement/index.md | [:white_check_mark:](pA/statement/index.md) | [:white_check_mark:](pB/statement/index.md) | [:white_check_mark:](pC/statement/index.md) | [:white_check_mark:](pD/statement/index.md) |
 | statement/index.pdf | [:white_check_mark:](pA/statement/index.pdf) | [:white_check_mark:](pB/statement/index.pdf) | [:white_check_mark:](pC/statement/index.pdf) | [:white_check_mark:](pD/statement/index.pdf) |
 
@@ -34,7 +34,7 @@
 | A | 10<br>$n = m = 1$ | 10<br>$n = 1$ | 10<br>$A_i$等差$1$遞增，$B_i$等差$1$遞增 | 10<br>$n = m\leq 200$ | 15<br>$A_i, B_i\leq 100$ | 15<br>$n = m$ | 15<br>$n, m\leq 200$ | 15<br>無額外限制 |
 | B | 15<br>$n\leq 100$ | 15<br>$n\leq 1000$ | 15<br>$n\leq 10000$ | 15<br>$n$為1000的倍數 | 15<br>$n$為100的倍數 | 25<br>無額外限制 |
 | C | 15<br>$n = 1$ | 15<br>$n \leq 20$ | 15<br>$A_i\leq 65535$ | 15<br>$n \leq 200$ | 20<br>$n \leq 1000$ | 20<br>無額外限制 |
-| D | 20<br>只出現`1 9`兩種牌 | 20<br>只出現`4 5 6`三種牌 | 20<br>每組3張牌的組合，最大值與最小值必定差2 | 20<br>每組牌以百位、十位、個位的順序看，必定為不嚴格遞增序列，例如:124 | 20<br>無額外限制 |
+| D | 20<br>只出現`1 9`兩種牌 | 20<br>只出現`4 5 6`三種牌 | 20<br>每組3張牌的組合，最大值與最小值必定差2 | 20<br>每組牌以百位、十位、個位的順序看，必定為不嚴格遞增序列，例如:`112`, `123` | 20<br>無額外限制 |
 
 <!-- subtasks end -->
 
