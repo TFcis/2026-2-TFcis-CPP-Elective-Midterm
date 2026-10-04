@@ -37,7 +37,7 @@ $B_1\ B_2\ B_3\ \cdots \ B_m$
  - $1\leq n, m\leq 3000$  
  - $1\leq A_i, B_i\leq 10^9$  
  - 所有輸入皆為正整數
-
+\clearpage
 ## 子任務
 \subtasks
 
@@ -63,6 +63,7 @@ $B_1\ B_2\ B_3\ \cdots \ B_m$
 @@@
 @@@
 ```
+\clearpage
 在經過相反方向旋轉90度後組合在一起有兩種方法：  
 A 方法，大小 $3\times 8$ 空隙 $8$ 格（多出來那排不算）
 ```
