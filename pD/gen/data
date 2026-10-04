@@ -1,7 +1,7 @@
 # see https://github.com/ioi-2017/tps/blob/master/docs/README.md#gendata
 @subtask samples
 manual 0-01.in
-manuel 0-02.in
+manual 0-02.in
 
 @subtask s1
 gen 1 a
@@ -14,7 +14,7 @@ gen 1 g
 gen 1 h
 gen 1 i
 gen 1 j
-manuel 1-01.in
+manual 1-01.in
 
 @subtask s2
 gen 2 k
@@ -27,7 +27,7 @@ gen 2 q
 gen 2 r
 gen 2 s
 gen 2 t
-manuel 2-01.in
+manual 2-01.in
 
 @subtask s3
 gen 3 u
@@ -45,7 +45,7 @@ gen 3 af
 gen 3 ag
 gen 3 ah
 gen 3 ai
-manuel 3-01.in
+manual 3-01.in
 
 @subtask s4
 gen 4 aj
@@ -63,7 +63,7 @@ gen 4 au
 gen 4 av
 gen 4 aw
 gen 4 ax
-manuel 4-01.in
+manual 4-01.in
 
 @subtask full
 @include samples
@@ -91,27 +91,27 @@ gen 5 az
 gen 5 ba
 gen 5 bb
 gen 5 bc
-manuel 5-01.in
-manuel 5-02.in
-manuel 5-03.in
-manuel 5-04.in
-manuel 5-05.in
-manuel 5-06.in
-manuel 5-07.in
-manuel 5-08.in
-manuel 5-09.in
-manuel 5-10.in
-manuel 5-11.in
-manuel 5-12.in
-manuel 5-13.in
-manuel 5-14.in
-manuel 5-15.in
-manuel 5-16.in
-manuel 5-17.in
-manuel 5-18.in
-manuel 5-19.in
-manuel 5-20.in
-manuel 5-21.in
-manuel 5-22.in
-manuel 5-23.in
-manuel 5-24.in
+manual 5-01.in
+manual 5-02.in
+manual 5-03.in
+manual 5-04.in
+manual 5-05.in
+manual 5-06.in
+manual 5-07.in
+manual 5-08.in
+manual 5-09.in
+manual 5-10.in
+manual 5-11.in
+manual 5-12.in
+manual 5-13.in
+manual 5-14.in
+manual 5-15.in
+manual 5-16.in
+manual 5-17.in
+manual 5-18.in
+manual 5-19.in
+manual 5-20.in
+manual 5-21.in
+manual 5-22.in
+manual 5-23.in
+manual 5-24.in
