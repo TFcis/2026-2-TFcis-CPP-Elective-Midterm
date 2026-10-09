@@ -2,7 +2,7 @@
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=0.4\textwidth]{abc.jpg}
+\includegraphics[width=0.4\textwidth]{a.jpg}
 \caption{安達與島村}
 \end{figure}
 
@@ -55,6 +55,14 @@
 ## 範例解釋
 第一組測資可以胡牌。  
 但是第二組測資不能胡牌，儘管全部集中起來後和第一組相同，但是題目不允許重新分配組合。
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.3\textwidth]{c.jpg}
+\includegraphics[width=0.3\textwidth]{d.jpg}
+\includegraphics[width=0.3\textwidth]{b.jpg}
+\caption{安達與島村}
+\end{figure}
 
 \clearpage
 
