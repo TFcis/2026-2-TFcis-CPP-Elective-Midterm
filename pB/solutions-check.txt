@@ -1,49 +1,52 @@
 correct.cpp
 solution            compile[OK]
 0-01                sol[OK]    0.009     check[OK]        1  [Correct]               
-0-02                sol[OK]    0.008     check[OK]        1  [Correct]               
+0-02                sol[OK]    0.009     check[OK]        1  [Correct]               
 1-01                sol[OK]    0.009     check[OK]        1  [Correct]               
 1-02                sol[OK]    0.009     check[OK]        1  [Correct]               
-1-03                sol[OK]    0.008     check[OK]        1  [Correct]               
+1-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+1-04                sol[OK]    0.009     check[OK]        1  [Correct]               
 2-01                sol[OK]    0.009     check[OK]        1  [Correct]               
 2-02                sol[OK]    0.009     check[OK]        1  [Correct]               
-2-03                sol[OK]    0.008     check[OK]        1  [Correct]               
+2-03                sol[OK]    0.009     check[OK]        1  [Correct]               
 2-04                sol[OK]    0.009     check[OK]        1  [Correct]               
-3-01                sol[OK]    0.008     check[OK]        1  [Correct]               
-3-02                sol[OK]    0.008     check[OK]        1  [Correct]               
-3-03                sol[OK]    0.008     check[OK]        1  [Correct]               
-3-04                sol[OK]    0.008     check[OK]        1  [Correct]               
+2-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+3-01                sol[OK]    0.009     check[OK]        1  [Correct]               
+3-02                sol[OK]    0.009     check[OK]        1  [Correct]               
+3-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+3-04                sol[OK]    0.009     check[OK]        1  [Correct]               
 3-05                sol[OK]    0.008     check[OK]        1  [Correct]               
-3-06                sol[OK]    0.008     check[OK]        1  [Correct]               
+3-06                sol[OK]    0.009     check[OK]        1  [Correct]               
+3-07                sol[OK]    0.009     check[OK]        1  [Correct]               
 4-01                sol[OK]    0.009     check[OK]        1  [Correct]               
 4-02                sol[OK]    0.009     check[OK]        1  [Correct]               
 4-03                sol[OK]    0.009     check[OK]        1  [Correct]               
 4-04                sol[OK]    0.009     check[OK]        1  [Correct]               
-4-05                sol[OK]    0.010     check[OK]        1  [Correct]               
+4-05                sol[OK]    0.009     check[OK]        1  [Correct]               
 5-01                sol[OK]    0.009     check[OK]        1  [Correct]               
 5-02                sol[OK]    0.009     check[OK]        1  [Correct]               
-5-03                sol[OK]    0.008     check[OK]        1  [Correct]               
-5-04                sol[OK]    0.009     check[OK]        1  [Correct]               
-5-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-03                sol[OK]    0.009     check[OK]        1  [Correct]               
+5-04                sol[OK]    0.010     check[OK]        1  [Correct]               
+5-05                sol[OK]    0.010     check[OK]        1  [Correct]               
 5-06                sol[OK]    0.009     check[OK]        1  [Correct]               
 6-01                sol[OK]    0.009     check[OK]        1  [Correct]               
 6-02                sol[OK]    0.009     check[OK]        1  [Correct]               
 6-03                sol[OK]    0.009     check[OK]        1  [Correct]               
-6-04                sol[OK]    0.008     check[OK]        1  [Correct]               
-6-05                sol[OK]    0.008     check[OK]        1  [Correct]               
-6-06                sol[OK]    0.008     check[OK]        1  [Correct]               
+6-04                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-05                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-06                sol[OK]    0.009     check[OK]        1  [Correct]               
 6-07                sol[OK]    0.009     check[OK]        1  [Correct]               
-6-08                sol[OK]    0.008     check[OK]        1  [Correct]               
-6-09                sol[OK]    0.010     check[OK]        1  [Correct]               
+6-08                sol[OK]    0.009     check[OK]        1  [Correct]               
+6-09                sol[OK]    0.011     check[OK]        1  [Correct]               
 6-10                sol[OK]    0.009     check[OK]        1  [Correct]               
 6-11                sol[OK]    0.009     check[OK]        1  [Correct]               
 samples             [2/2 tests]    [Correct]             [0/0 pts]      [match with expected]             0-01
-s1                  [3/3 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
-s2                  [4/4 tests]    [Correct]             [15/15 pts]    [match with expected]             2-01
-s3                  [6/6 tests]    [Correct]             [15/15 pts]    [match with expected]             3-01
-s4                  [5/5 tests]    [Correct]             [15/15 pts]    [match with expected]             4-01
-s5                  [6/6 tests]    [Correct]             [15/15 pts]    [match with expected]             5-01
-full                [11/11 tests]  [Correct]             [25/25 pts]    [match with expected]             6-01
+s1                  [4/4 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s2                  [9/9 tests]    [Correct]             [15/15 pts]    [match with expected]             1-01
+s3                  [16/16 tests]  [Correct]             [15/15 pts]    [match with expected]             1-01
+s4                  [21/21 tests]  [Correct]             [15/15 pts]    [match with expected]             1-01
+s5                  [27/27 tests]  [Correct]             [15/15 pts]    [match with expected]             1-01
+full                [38/38 tests]  [Correct]             [25/25 pts]    [match with expected]             1-01
 
 Subtask summary
 100/100 pts
