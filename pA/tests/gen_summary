@@ -13,57 +13,69 @@
 2-05	 19	gen 2 spijdef
 2-06	 20	gen 2 srf
 2-07	 21	gen 2 esfok
-3-01	 24	gen 3 sndvgljs
-3-02	 25	gen 3 soidvgh
-3-03	 26	gen 3 xcbijsgdf
-3-04	 27	gen 3 spaedfoij
-3-05	 28	gen 3 sdpig
-3-06	 29	gen 3 qdfijbg
-4-01	 32	gen 4 pdfibhknm
-4-02	 33	gen 4 poghjknm
-4-03	 34	gen 4 rufgdkjbn 
-4-04	 35	gen 4 gufodjnb
-4-05	 36	gen 4 sriukdg
-5-01	 39	gen 5 wopeidfgv
-5-02	 40	gen 5 qpeoimfj
-5-03	 41	gen 5 xcnj
-5-04	 42	gen 5 lhknfgb
-5-05	 43	gen 5 htpfogjmb
-5-06	 44	gen 5 torndfljv
-6-01	 47	gen 6 qidsufvb
-6-02	 48	gen 6 qpoadfvkm
-6-03	 49	gen 6 yhbmcxn
-6-04	 50	gen 6 siakudjnf
-6-05	 51	gen 6 kjmhgklv
-6-06	 52	gen 6 hfdcxs
-7-01	 55	gen 7 xlknmgf
-7-02	 56	gen 7 clbihkn
-7-03	 57	gen 7 kdhxjbvgx
-7-04	 58	gen 7 xckjnb
-7-05	 59	gen 7 jmhnlkvbn
-7-06	 60	gen 7 xcjvg
-7-07	 61	gen 7 adszlkxjh
-8-01	 72	gen 8 zxhjfg
-8-02	 73	gen 8 uhjnlgvbkdhn
-8-03	 74	gen 8 cxhb
-8-04	 75	gen 8 jxhdvfgb
-8-05	 76	gen 8 xkdjgh
-8-06	 77	gen 8 sodigvhn
-8-07	 78	gen 8 jnvbkjcb
-8-08	 79	gen 8 psaeg
-8-09	 80	gen 8 tgondsbilvg
-8-10	 81	gen 8 toesndg
-8-11	 82	gen 8 qouebfv
-8-12	 83	gen 8 wsoendbig
-8-13	 84	gen 8 sdlihndbig
-8-14	 85	gen 8 xckhjbg
-8-15	 86	gen 8 xuievbg
-8-16	 87	gen 8 xkdhfuygwjdv
-8-17	 88	gen 9 sedfrghjk
-8-18	 89	gen 9 dfujyghvb
-8-19	 90	gen 10 sifghb
-8-20	 91	gen 10 gonh
-8-21	 92	gen 10 jghfknbg
-8-22	 93	gen 11 gdkfubg
-8-23	 94	gen 11 sdugjb
-8-24	 95	gen 11 ojighkf
+2-08	 22	manual 10-05_3.in
+3-01	 25	gen 3 sndvgljs
+3-02	 26	gen 3 soidvgh
+3-03	 27	gen 3 xcbijsgdf
+3-04	 28	gen 3 spaedfoij
+3-05	 29	gen 3 sdpig
+3-06	 30	gen 3 qdfijbg
+4-01	 33	gen 4 pdfibhknm
+4-02	 34	gen 4 poghjknm
+4-03	 35	gen 4 rufgdkjbn 
+4-04	 36	gen 4 gufodjnb
+4-05	 37	gen 4 sriukdg
+4-06	 38	manual 10-03.in
+4-07	 39	manual 10-04.in
+5-01	 42	gen 5 wopeidfgv
+5-02	 43	gen 5 qpeoimfj
+5-03	 44	gen 5 xcnj
+5-04	 45	gen 5 lhknfgb
+5-05	 46	gen 5 htpfogjmb
+5-06	 47	gen 5 torndfljv
+5-07	 48	manual 10-01.in
+5-08	 49	manual 10-02.in
+5-09	 50	manual 10-03.in
+5-10	 51	manual 10-04.in
+5-11	 52	manual 10-05.in
+6-01	 55	gen 6 qidsufvb
+6-02	 56	gen 6 qpoadfvkm
+6-03	 57	gen 6 yhbmcxn
+6-04	 58	gen 6 siakudjnf
+6-05	 59	gen 6 kjmhgklv
+6-06	 60	gen 6 hfdcxs
+6-07	 61	manual 10-03.in
+6-08	 62	manual 10-04.in
+7-01	 65	gen 7 xlknmgf
+7-02	 66	gen 7 clbihkn
+7-03	 67	gen 7 kdhxjbvgx
+7-04	 68	gen 7 xckjnb
+7-05	 69	gen 7 jmhnlkvbn
+7-06	 70	gen 7 xcjvg
+7-07	 71	gen 7 adszlkxjh
+7-08	 72	manual 10-04.in
+7-09	 73	manual 10-05.in
+8-01	 84	gen 8 zxhjfg
+8-02	 85	gen 8 uhjnlgvbkdhn
+8-03	 86	gen 8 cxhb
+8-04	 87	gen 8 jxhdvfgb
+8-05	 88	gen 8 xkdjgh
+8-06	 89	gen 8 sodigvhn
+8-07	 90	gen 8 jnvbkjcb
+8-08	 91	gen 8 psaeg
+8-09	 92	gen 8 tgondsbilvg
+8-10	 93	gen 8 toesndg
+8-11	 94	gen 8 qouebfv
+8-12	 95	gen 8 wsoendbig
+8-13	 96	gen 8 sdlihndbig
+8-14	 97	gen 8 xckhjbg
+8-15	 98	gen 8 xuievbg
+8-16	 99	gen 8 xkdhfuygwjdv
+8-17	100	gen 9 sedfrghjk
+8-18	101	gen 9 dfujyghvb
+8-19	102	gen 10 sifghb
+8-20	103	gen 10 gonh
+8-21	104	gen 10 jghfknbg
+8-22	105	gen 11 gdkfubg
+8-23	106	gen 11 sdugjb
+8-24	107	gen 11 ojighkf
