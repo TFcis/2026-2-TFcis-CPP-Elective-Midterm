@@ -2,7 +2,9 @@
 
 \begin{figure}[h]
 \centering
-\includegraphics[width=0.4\textwidth]{a.jpg}
+\includegraphics[width=0.3\textwidth]{a.jpg}
+\includegraphics[width=0.3\textwidth]{e.jpg}
+\includegraphics[width=0.3\textwidth]{f.jpg}
 \caption{安達與島村}
 \end{figure}
 
