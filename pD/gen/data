@@ -46,6 +46,9 @@ gen 3 ag
 gen 3 ah
 gen 3 ai
 manual 3-01.in
+manual 3-02.in
+manual 3-03.in
+manual 3-04.in
 
 @subtask s4
 gen 4 aj
@@ -64,6 +67,9 @@ gen 4 av
 gen 4 aw
 gen 4 ax
 manual 4-01.in
+manual 4-02.in
+manual 4-03.in
+manual 4-04.in
 
 @subtask full
 @include samples
