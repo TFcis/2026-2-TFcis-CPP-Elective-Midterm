@@ -19,6 +19,7 @@ gen 2 bgnklgmdif
 gen 2 spijdef
 gen 2 srf
 gen 2 esfok
+manual 10-05_3.in
 
 @subtask s3
 gen 3 sndvgljs
@@ -34,6 +35,8 @@ gen 4 poghjknm
 gen 4 rufgdkjbn 
 gen 4 gufodjnb
 gen 4 sriukdg
+manual 10-03.in
+manual 10-04.in
 
 @subtask s5
 gen 5 wopeidfgv
@@ -42,6 +45,11 @@ gen 5 xcnj
 gen 5 lhknfgb
 gen 5 htpfogjmb
 gen 5 torndfljv
+manual 10-01.in
+manual 10-02.in
+manual 10-03.in
+manual 10-04.in
+manual 10-05.in
 
 @subtask s6
 gen 6 qidsufvb
@@ -50,6 +58,8 @@ gen 6 yhbmcxn
 gen 6 siakudjnf
 gen 6 kjmhgklv
 gen 6 hfdcxs
+manual 10-03.in
+manual 10-04.in
 
 @subtask s7
 gen 7 xlknmgf
@@ -59,6 +69,8 @@ gen 7 xckjnb
 gen 7 jmhnlkvbn
 gen 7 xcjvg
 gen 7 adszlkxjh
+manual 10-04.in
+manual 10-05.in
 
 @subtask full
 @include samples

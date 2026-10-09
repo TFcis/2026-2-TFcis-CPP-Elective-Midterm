@@ -7,22 +7,31 @@ manual 0-02.in
 gen 1 a
 gen 1 b
 gen 1 c
+manual 10-04.in
 
 @subtask s2
+@include s1
 gen 2 are
 gen 2 aesrf
 gen 7 qwe
 gen 2 kpol
+manual 10-03.in
 
 @subtask s3
+@include s1
+@include s2
 gen 3 eafds
 gen 3 esafd
 gen 3 qerfokl
 gen 3 piodjfxgb
 gen 8 peasirtfj
 gen 3 osipdngm
+manual 10-05.in
 
 @subtask s4
+@include s1
+@include s2
+@include s3
 gen 4 sgfnj
 gen 4 sldfikgnm
 gen 4 slketmnfg
@@ -30,6 +39,10 @@ gen 4 wseioj
 gen 4 qpieor
 
 @subtask s5
+@include s1
+@include s2
+@include s3
+@include s4
 gen 5 iposjert
 gen 5 peojr
 gen 5 steoihgj
@@ -38,6 +51,11 @@ gen 5 qpoijeh
 gen 5 asdfgh
 
 @subtask full
+@include s1
+@include s2
+@include s3
+@include s4
+@include s5
 gen 6 seltgjdkfi
 gen 6 weoitrj
 gen 6 aoeisrjh
