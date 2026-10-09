@@ -11,7 +11,7 @@
 | subtasks.json syntax | [:white_check_mark:](pA/subtasks.json) | [:white_check_mark:](pB/subtasks.json) | [:white_check_mark:](pC/subtasks.json) | [:white_check_mark:](pD/subtasks.json) |
 | contest_name |  [:white_check_mark:](pA/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:white_check_mark:](pB/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:white_check_mark:](pC/problem.json)<br>115學年度上學期高一選修程式設計期中考 | [:white_check_mark:](pD/problem.json)<br>115學年度上學期高一選修程式設計期中考 |
 | problem_label |  [:white_check_mark:](pA/problem.json) | [:white_check_mark:](pB/problem.json) | [:white_check_mark:](pC/problem.json) | [:white_check_mark:](pD/problem.json) |
-| name |  [:white_check_mark:](pA/problem.json)<br>LOVEYURI | [:white_check_mark:](pB/problem.json)<br>INDEX_vs_DAWNMA | [:white_check_mark:](pC/problem.json)<br>ITEM | [:white_check_mark:](pD/problem.json)<br>Shimamura Sword |
+| name |  [:white_check_mark:](pA/problem.json)<br>LOVEYURI | [:white_check_mark:](pB/problem.json)<br>INDEX_vs_DAWNMA | [:white_check_mark:](pC/problem.json)<br>ITEM | [:white_check_mark:](pD/problem.json)<br>ShimamuraSword |
 | title |  [:white_check_mark:](pA/problem.json)<br>關於AIM擴散力場在特定波段下的增幅反應 | [:white_check_mark:](pB/problem.json)<br>以凡人之身對抗天命 | [:white_check_mark:](pC/problem.json)<br>能力追蹤 | [:white_check_mark:](pD/problem.json)<br>真難搞耶... |
 | memory_limit |  512 | 512 | 512 | 512 |
 | time_limit |  1.0 | 1.0 | 1.0 | 1.0 |
